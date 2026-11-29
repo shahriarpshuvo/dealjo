@@ -1,23 +1,44 @@
-import { AutomationsBento } from "@/components/home/automations-bento";
-import { CustomerExperience } from "@/components/home/customer-experience";
-import { FinalCta } from "@/components/home/final-cta";
-import { Hero } from "@/components/home/hero";
-import { HowItWorks } from "@/components/home/how-it-works";
-import { Problem } from "@/components/home/problem";
-import { WhoItsFor } from "@/components/home/who-its-for";
-import { Comparison } from "@/components/home/comparison";
+import { SiteFooter } from "@/components/site-footer";
+import { SiteNav } from "@/components/site-nav";
+import { Automations } from "@/components/sections/automations";
+import { LostRegularCalculator } from "@/components/sections/calculator";
+import { Comparison, CtaBand } from "@/components/sections/comparison";
+import { CustomerExperience } from "@/components/sections/customer-experience";
+import { DashboardOnPhoto } from "@/components/sections/dashboard-on-photo";
+import { FinalCta } from "@/components/sections/final-cta";
+import { Hero } from "@/components/sections/hero";
+import { MerchantLogos } from "@/components/sections/merchant-logos";
+import { HowItWorks } from "@/components/sections/how-it-works";
+import { OwnerBrief } from "@/components/sections/owner-brief";
+import { PosConnections } from "@/components/sections/pos-connections";
+import { Problem } from "@/components/sections/problem";
+import { Questions } from "@/components/sections/questions";
+import { Rules } from "@/components/sections/rules";
+import { WhoItsFor } from "@/components/sections/who-its-for";
 
 export default function Home() {
   return (
     <>
-      <Hero />
-      <Problem />
-      <HowItWorks />
-      <AutomationsBento />
-      <CustomerExperience />
-      <Comparison />
-      <WhoItsFor />
-      <FinalCta />
+      <SiteNav />
+      <main>
+        <Hero />
+        <DashboardOnPhoto />
+        <MerchantLogos />
+        <PosConnections />
+        <Problem />
+        <HowItWorks />
+        <Rules />
+        <Automations />
+        <OwnerBrief />
+        <CustomerExperience />
+        <CtaBand />
+        <LostRegularCalculator />
+        <Comparison />
+        <WhoItsFor />
+        <Questions />
+        <FinalCta />
+      </main>
+      <SiteFooter />
     </>
   );
 }

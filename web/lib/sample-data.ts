@@ -27,6 +27,35 @@ export const returningByWeek = [
 
 export const switchedOnWeek = 5;
 
+export const tallyPeriods = [
+  {
+    id: "month",
+    label: "Month",
+    range: "Nov 1 to 30",
+    caption: "customers came back to Juniper Coffee this month.",
+    total: 64,
+    lines: [
+      { label: "Rhythm nudges", detail: "every 7 to 14 days", count: 30 },
+      { label: "Second-visit converter", detail: "first timers, within 14 days", count: 18 },
+      { label: "Win-back ladder", detail: "day 30, 60 and 90", count: 9 },
+      { label: "Moment triggers", detail: "birthdays and rainy mornings", count: 7 },
+    ],
+  },
+  {
+    id: "week",
+    label: "Week",
+    range: "Nov 24 to 30",
+    caption: "customers came back to Juniper Coffee this week.",
+    total: 30,
+    lines: [
+      { label: "Rhythm nudges", detail: "every 7 to 14 days", count: 14 },
+      { label: "Second-visit converter", detail: "first timers, within 14 days", count: 8 },
+      { label: "Win-back ladder", detail: "day 30, 60 and 90", count: 5 },
+      { label: "Moment triggers", detail: "birthdays and rainy mornings", count: 3 },
+    ],
+  },
+];
+
 export type CustomerStatus = "regular" | "drifting" | "lapsed" | "new";
 
 export interface Customer {
@@ -75,7 +104,7 @@ export const automationGroups: AutomationGroup[] = [
     title: "Bring customers back",
     blurb: "Reach each customer at the moment their own rhythm starts to slip.",
     automations: [
-      { id: "rhythm", name: "Rhythm nudges", on: true, result: "31 returned" },
+      { id: "rhythm", name: "Rhythm nudges", on: true, result: "30 returned" },
       { id: "second-visit", name: "Second-visit converter", on: true, result: "18 of 26 returned" },
       { id: "win-back", name: "Win-back ladder", on: true, result: "9 returned" },
     ],
@@ -143,3 +172,143 @@ export const customerPass = {
   tier: "Insider",
   offer: "A new oat drink, on us this week",
 };
+
+export const rulesChannels = [
+  { id: "sms", label: "SMS" },
+  { id: "email", label: "Email" },
+  { id: "wallet", label: "Wallet pass" },
+  { id: "page", label: "Customer page" },
+];
+
+export const rulesGroups = [
+  {
+    id: "bring-back",
+    label: "Bring customers back",
+    events: [
+      { id: "rhythm", label: "Rhythm nudges", description: "Timed to each customer's own cycle" },
+      { id: "second-visit", label: "Second-visit converter", description: "A reason to return within 14 days" },
+      { id: "win-back", label: "Win-back ladder", description: "Day 30, 60 and 90 of absence" },
+    ],
+  },
+  {
+    id: "fill-demand",
+    label: "Fill demand when you need it",
+    events: [
+      { id: "moments", label: "Moment triggers", description: "Birthdays and rainy mornings" },
+      {
+        id: "regulars",
+        label: "Regulars who would come anyway",
+        description: "Never offered a discount",
+        locked: { sms: "Never offered a discount", email: "Never offered a discount", wallet: "Never offered a discount", page: "Never offered a discount" },
+      },
+    ],
+  },
+  {
+    id: "grow-basket",
+    label: "Grow the basket",
+    events: [{ id: "refill", label: "Refill reminders", description: "When a product is likely running out" }],
+  },
+  {
+    id: "word-of-mouth",
+    label: "Grow word of mouth",
+    events: [{ id: "reviews", label: "Review routing", description: "After a second or third good visit" }],
+  },
+];
+
+export const rulesDefaults: Record<string, Record<string, boolean>> = {
+  rhythm: { sms: true, email: true, wallet: true, page: false },
+  "second-visit": { sms: true, email: true, wallet: false, page: true },
+  "win-back": { sms: false, email: true, wallet: false, page: true },
+  moments: { sms: true, email: true, wallet: true, page: true },
+  refill: { sms: true, email: false, wallet: true, page: false },
+  reviews: { sms: true, email: true, wallet: false, page: false },
+};
+
+export const rulesLimit = {
+  label: "Maximum discount",
+  hint: "Only for customers at risk of lapsing",
+  value: "10%",
+  options: ["5%", "10%", "15%", "20%"],
+};
+
+export const rulesFooter = "Nothing is sent outside your rules, and every automation can be reviewed before it goes live.";
+
+const briefRevenue = String(thisMonth.revenueBroughtBack).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+
+export const ownerBrief = {
+  subject: "Your week at Juniper Coffee",
+  bodies: {
+    Warm: `Hi {name}, here is how the month is going at Juniper Coffee. ${thisMonth.customersBroughtBack} customers came back and spent $${briefRevenue} with us. ${thisMonth.aboutToDrift} regulars are starting to drift, each a few days past their usual rhythm. I suggest a gentle nudge to those ${thisMonth.aboutToDrift} this week. Nothing goes out until you approve it.`,
+    Plain: `{name}, this month ${thisMonth.customersBroughtBack} customers came back to Juniper Coffee and spent $${briefRevenue}. ${thisMonth.aboutToDrift} customers are about to drift. Suggested action: send a rhythm nudge to those ${thisMonth.aboutToDrift}. You approve it before anything is sent.`,
+    Upbeat: `Hi {name}, good month at Juniper Coffee. ${thisMonth.customersBroughtBack} customers came back and brought $${briefRevenue} with them. ${thisMonth.aboutToDrift} regulars are slipping a little, and one nudge now should bring a good few of them back. Want me to send it? It waits for your tap.`,
+  } as Record<string, string>,
+};
+
+export const nudgeOptions = [
+  {
+    id: "nudge",
+    label: "Send 23 nudges",
+    title: nextAction.title,
+    detail: nextAction.body,
+    confidence: 0.78,
+    reasons: [
+      "Last week a rhythm nudge went to 42 customers and 14 came back.",
+      `Sam Okafor, Priya Lal and Dana Morin are on the list.`,
+    ],
+    result: "Sending 23 nudges",
+  },
+  {
+    id: "offer",
+    label: "Add a small offer",
+    title: "Send the nudge with a small offer attached",
+    detail: `Same 23 customers, with an offer up to your maximum discount. Regulars who would come anyway are never offered a discount.`,
+    confidence: 0.61,
+    result: "Sending 23 nudges with an offer",
+  },
+  {
+    id: "wait",
+    label: "Wait three days",
+    title: "Wait three days, then nudge",
+    detail: "Some of them may come back on their own. The longer they stay away, the harder a nudge has to work.",
+    confidence: 0.34,
+    result: "Nudge scheduled for Friday",
+  },
+];
+
+export const connectors = [
+  {
+    id: "shopify-pos",
+    name: "Shopify POS",
+    kind: "Point of sale",
+    status: "First integration",
+    description: "Being built first. Once it is ready, every visit and sale flows in from the till automatically.",
+  },
+  {
+    id: "lightspeed-retail",
+    name: "Lightspeed Retail",
+    kind: "Point of sale",
+    status: "Planned",
+    description: "Planned after the first integration, so the till you already run can feed DealJo.",
+  },
+  {
+    id: "clover",
+    name: "Clover",
+    kind: "Point of sale",
+    status: "Planned",
+    description: "Planned after the first integration, so the till you already run can feed DealJo.",
+  },
+  {
+    id: "square",
+    name: "Square",
+    kind: "Point of sale",
+    status: "Planned",
+    description: "Planned after the first integration, so the till you already run can feed DealJo.",
+  },
+  {
+    id: "qr-check-in",
+    name: "QR check-in",
+    kind: "No till needed",
+    status: "Works without a till",
+    description: "Customers join in seconds by scanning a QR code at the counter, with no app to download.",
+  },
+];

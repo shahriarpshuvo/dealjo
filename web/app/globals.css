@@ -352,7 +352,7 @@
   --grey-700: #4d4d4d;
   --font-sans: var(--font-seed), "Hiragino Sans", sans-serif;
   --font-heading: var(--font-sans);
-  --radius: 12px;
+  --radius: 10px;
   --background: var(--paper);
   --foreground: var(--ink);
   --card: var(--paper);
@@ -421,7 +421,7 @@
   --card-foreground: #ffffff;
   --popover: #1c1c1c;
   --popover-foreground: #ffffff;
-  --primary: var(--green);
+  --primary: #f5f5f5;
   --primary-foreground: var(--ink);
   --secondary: var(--ink-soft);
   --secondary-foreground: #ffffff;
@@ -434,12 +434,15 @@
   --ring: var(--green);
   --destructive: #ef5350;
   --destructive-foreground: #ffffff;
-  --success-foreground: var(--ink);
+  --success: var(--green);
+  --success-foreground: #a6f5be;
   --sidebar-border: var(--ink-soft);
   --sidebar-accent: var(--ink-soft);
+  --chart-1: var(--green);
   --chart-2: #ffffff;
   --chart-3: var(--grey-600);
-  --chart-5: var(--grey-700);
+  --chart-4: var(--grey-400);
+  --chart-5: var(--grey-500);
   --chart-line-primary: #ffffff;
   --chart-background: var(--ink);
   --chart-foreground: #ffffff;

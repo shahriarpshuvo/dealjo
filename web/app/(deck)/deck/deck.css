@@ -1,0 +1,52 @@
+@page {
+  size: 1920px 1080px;
+  margin: 0;
+}
+
+@media print {
+  html,
+  body {
+    background: none !important;
+  }
+
+  .deck-root {
+    --fit: 1 !important;
+    position: static !important;
+    display: block !important;
+    background: none !important;
+  }
+
+  .deck-stage {
+    display: block !important;
+  }
+
+  .deck-controls {
+    display: none !important;
+  }
+
+  .deck-page {
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+    width: 1920px !important;
+    height: 1080px !important;
+    translate: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    visibility: visible !important;
+    break-after: page;
+    break-inside: avoid;
+  }
+
+  .deck-page:last-child {
+    break-after: auto;
+  }
+
+  .deck-page *,
+  .deck-page *::before,
+  .deck-page *::after {
+    box-shadow: none !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}

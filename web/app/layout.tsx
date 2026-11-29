@@ -18,9 +18,9 @@ const cookie = Cookie({
 });
 
 export const metadata: Metadata = {
-  title: "DealJo, turn first visits into regulars",
+  title: "DealJo, the Repeat Demand Engine for local shops",
   description:
-    "DealJo connects to the till you already use, learns how often each customer visits, and brings them back the moment they start to drift.",
+    "DealJo is the Repeat Demand Engine for local shops. It connects to the till you already use, learns how often each customer visits, and brings them back the moment they start to drift.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
