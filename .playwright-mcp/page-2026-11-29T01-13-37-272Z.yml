@@ -1,0 +1,82 @@
+- generic [ref=f12e4]:
+  - navigation [ref=f12e5]:
+    - generic [ref=f12e6]:
+      - generic [ref=f12e7]:
+        - link "Unsplash Home" [ref=f12e8] [cursor=pointer]:
+          - /url: /
+          - img "Unsplash Home" [ref=f12e9]
+        - link "Photos" [ref=f12e11] [cursor=pointer]:
+          - /url: /
+        - link "Illustrations" [ref=f12e14] [cursor=pointer]:
+          - /url: /illustrations
+      - generic [ref=f12e17]:
+        - button "Explore" [ref=f12e18] [cursor=pointer]
+        - button "Collections" [ref=f12e21] [cursor=pointer]
+        - button "Download History" [ref=f12e24] [cursor=pointer]
+      - button "Bookmarks" [ref=f12e28] [cursor=pointer]
+    - generic [ref=f12e31]:
+      - link "Log in / Sign up" [ref=f12e32] [cursor=pointer]:
+        - /url: /login?referrer=%2Fs%2Fphotos%2Fhair-salon-stylist%3Forientation%3Dlandscape%26license%3Dfree
+      - button "Language" [ref=f12e35] [cursor=pointer]
+      - button "Menu" [ref=f12e38] [cursor=pointer]
+  - generic [ref=f12e41]:
+    - generic [ref=f12e42]:
+      - navigation [ref=f12e43]:
+        - search "Find visuals sitewide" [ref=f12e45]:
+          - button "Search Unsplash" [ref=f12e46] [cursor=pointer]
+          - combobox [ref=f12e49]:
+            - searchbox "Search Unsplash" [ref=f12e50]: hair salon stylist
+            - listbox
+          - button "Clear" [ref=f12e51] [cursor=pointer]
+          - button "Visual Search" [ref=f12e56] [cursor=pointer]
+        - generic [ref=f12e59]:
+          - link "Get Unsplash+" [ref=f12e60] [cursor=pointer]:
+            - /url: /plus
+          - link "Log in" [ref=f12e61] [cursor=pointer]:
+            - /url: /login?referrer=%2Fs%2Fphotos%2Fhair-salon-stylist%3Forientation%3Dlandscape%26license%3Dfree
+        - button "Submit an image" [ref=f12e63] [cursor=pointer]
+      - generic [ref=f12e64]:
+        - generic [ref=f12e70]:
+          - list [ref=f12e71]:
+            - listitem [ref=f12e72]:
+              - link "Photos 198":
+                - /url: /s/photos/hair-salon-stylist?orientation=landscape&license=free
+                - text: Photos
+                - generic: "198"
+            - listitem [ref=f12e73]:
+              - link "Illustrations 2" [ref=f12e74] [cursor=pointer]:
+                - /url: /s/illustrations/hair-salon-stylist?orientation=landscape&license=free
+                - text: Illustrations
+                - generic [ref=f12e77]: "2"
+            - listitem [ref=f12e78]:
+              - button "More" [ref=f12e79] [cursor=pointer]
+          - button "Filters" [ref=f12e81] [cursor=pointer]
+        - generic [ref=f12e85]:
+          - heading "Hair salon stylist" [level=1] [ref=f12e87]
+          - generic [ref=f12e91]:
+            - link "hair salon" [ref=f12e93] [cursor=pointer]:
+              - /url: /s/photos/hair-salon?orientation=landscape&license=free
+            - link "hair" [ref=f12e95] [cursor=pointer]:
+              - /url: /s/photos/hair?orientation=landscape&license=free
+            - link "salon" [ref=f12e97] [cursor=pointer]:
+              - /url: /s/photos/salon?orientation=landscape&license=free
+            - link "business" [ref=f12e99] [cursor=pointer]:
+              - /url: /s/photos/business?orientation=landscape&license=free
+            - link "beauty" [ref=f12e101] [cursor=pointer]:
+              - /url: /s/photos/beauty?orientation=landscape&license=free
+            - link "chair" [ref=f12e103] [cursor=pointer]:
+              - /url: /s/photos/chair?orientation=landscape&license=free
+            - link "hairdresser" [ref=f12e105] [cursor=pointer]:
+              - /url: /s/photos/hairdresser?orientation=landscape&license=free
+            - link "haircut" [ref=f12e107] [cursor=pointer]:
+              - /url: /s/photos/haircut?orientation=landscape&license=free
+            - link "hair cut" [ref=f12e109] [cursor=pointer]:
+              - /url: /s/photos/hair-cut?orientation=landscape&license=free
+            - link "beauty salon" [ref=f12e111] [cursor=pointer]:
+              - /url: /s/photos/beauty-salon?orientation=landscape&license=free
+            - link "salon interior" [ref=f12e113] [cursor=pointer]:
+              - /url: /s/photos/salon-interior?orientation=landscape&license=free
+            - link "hair care" [ref=f12e115] [cursor=pointer]:
+              - /url: /s/photos/hair-care?orientation=landscape&license=free
+    - generic:
+      - region "Notifications"

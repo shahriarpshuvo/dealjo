@@ -1,0 +1,276 @@
+- generic [ref=f14e2]:
+  - banner [ref=f14e3]:
+    - generic [ref=f14e5]:
+      - generic [ref=f14e6]:
+        - link "understory.io" [ref=f14e7] [cursor=pointer]:
+          - /url: /?r=0
+        - navigation [ref=f14e20]:
+          - generic [ref=f14e22]:
+            - button [ref=f14e24] [cursor=pointer]:
+              - link "Booking system" [ref=f14e25]:
+                - /url: /all-in-one-solution
+            - button [ref=f14e27] [cursor=pointer]:
+              - link "Marketing" [ref=f14e28]:
+                - /url: /overview
+            - button [ref=f14e30] [cursor=pointer]:
+              - paragraph [ref=f14e31]: Made for
+            - link "Pricing" [ref=f14e32] [cursor=pointer]:
+              - /url: /pricing
+      - generic [ref=f14e33]:
+        - link "Login" [ref=f14e35] [cursor=pointer]:
+          - /url: https://backoffice.understory.io/login?language=en
+        - link "Book a demo" [ref=f14e39] [cursor=pointer]:
+          - /url: /book-a-demo
+        - link "Try for free" [ref=f14e42] [cursor=pointer]:
+          - /url: https://preview.understory.io/
+  - main [ref=f14e45]:
+    - generic [ref=f14e51]:
+      - generic [ref=f14e52]:
+        - paragraph [ref=f14e54]: Booking management
+        - heading "Keep your schedule running smoothly" [level=1] [ref=f14e55]
+      - generic [ref=f14e56]:
+        - paragraph [ref=f14e57]: Managing bookings shouldn't mean drowning in spreadsheets or digging through your inbox. Understory gives you complete control over every reservation, refund, and last-minute change.
+        - generic [ref=f14e58]:
+          - link "Try Understory for free" [ref=f14e59] [cursor=pointer]:
+            - /url: https://preview.understory.io/
+          - link "Get in touch" [ref=f14e71] [cursor=pointer]:
+            - /url: /book-a-demo
+    - generic [ref=f14e80]:
+      - generic [ref=f14e81]:
+        - generic [ref=f14e82]:
+          - paragraph [ref=f14e84]: Search & filtering
+          - heading "Find what you need, fast" [level=2] [ref=f14e85]
+          - paragraph [ref=f14e86]: Need to check a guest's details, update a ticket, or move a booking? Find what you need in seconds. When plans change, you can adjust or cancel bookings in just a few clicks.
+        - img "Search interface overlay showing a list of three users with names, emails, and ticket details, displayed over a background image of a person in boots sitting by an orange van near a lakeside." [ref=f14e88]
+      - generic [ref=f14e89]:
+        - generic [ref=f14e90]:
+          - paragraph [ref=f14e92]: Manual booking creation
+          - heading "Handle unique requests your way" [level=2] [ref=f14e93]
+          - paragraph [ref=f14e94]: Some bookings don't fit the mould, and that’s okay. Add and manage bookings manually whenever you need to stay in control of the details.
+        - img "Event card titled 'Make the perfect pizza' scheduled for July 30th, 2025, from 10:00 to 11:00 at City Center, showing 31 of 32 spots booked, no guide, English language, with options to see details, edit date, and add booking." [ref=f14e96]
+      - generic [ref=f14e97]:
+        - generic [ref=f14e98]:
+          - paragraph [ref=f14e100]: Flexible bookings
+          - heading "Make changes without starting over" [level=2] [ref=f14e101]
+          - paragraph [ref=f14e102]: Guest numbers changed? Someone needs to reschedule? Quickly add or remove tickets or move a booking to another date.
+        - img "Man wearing glasses and a flat cap drinks from a glass with a menu overlay showing options to Edit, Make standard, and Delete." [ref=f14e104]
+    - generic [ref=f14e110]:
+      - generic [ref=f14e111]:
+        - link [ref=f14e112] [cursor=pointer]:
+          - /url: "#refunds"
+          - paragraph [ref=f14e113]: Refunds
+        - link [ref=f14e114] [cursor=pointer]:
+          - /url: "#status"
+          - paragraph [ref=f14e115]: Status filtering
+        - link [ref=f14e116] [cursor=pointer]:
+          - /url: "#guest"
+          - paragraph [ref=f14e117]: Guest self-service
+      - generic [ref=f14e118]:
+        - generic [ref=f14e119]:
+          - generic [ref=f14e120]:
+            - paragraph [ref=f14e122]: Refunds
+            - heading "Issue refunds in one click" [level=2] [ref=f14e123]
+            - paragraph [ref=f14e124]: Canceled ticket? Equipment rental no longer needed? Refund the exact amount instantly – whether it's a full booking or just a single add-on. One click, done.
+          - generic:
+            - img "Hiker with a red backpack climbing rocky terrain in a mountainous area under a blue sky with some clouds."
+        - generic [ref=f14e125]:
+          - generic [ref=f14e126]:
+            - paragraph [ref=f14e128]: Status filtering
+            - heading "See your schedule at a glance" [level=2] [ref=f14e129]
+            - paragraph [ref=f14e130]: Filter events by status – active, inactive, canceled, and more – so you always know what's coming up and what needs attention.
+          - generic:
+            - img "Calendar view showing scheduled activities for kayaking and water yoga on various dates in a month."
+        - generic [ref=f14e132]:
+          - paragraph [ref=f14e134]: Guest self-service
+          - heading "Let guests help themselves" [level=2] [ref=f14e135]
+          - paragraph [ref=f14e136]: Allow guests to reschedule or cancel on their own, without back-and-forth. Get your time back to focus on what you do best.
+    - generic [ref=f14e142]:
+      - generic [ref=f14e143]:
+        - paragraph [ref=f14e145]: How Understory works
+        - paragraph [ref=f14e146]: Up and running in one day
+      - generic [ref=f14e148]:
+        - generic [ref=f14e149]:
+          - generic [ref=f14e150]:
+            - paragraph [ref=f14e151]: "1"
+            - img [ref=f14e153]:
+              - generic:
+                - generic:
+                  - generic:
+                    - generic "Upload images"
+            - paragraph [ref=f14e154]: Set up your experiences
+          - paragraph [ref=f14e156]: Add your experiences, set your prices, customise your booking page. Make it yours – colours, fonts, images that match your brand.
+        - generic [ref=f14e157]:
+          - generic [ref=f14e158]:
+            - paragraph [ref=f14e159]: "2"
+            - img "Hands kneading dough next to a dark green button labeled 'Book now'." [ref=f14e160]
+            - paragraph [ref=f14e161]: Open for bookings
+          - paragraph [ref=f14e163]: Share your experience on your website, social channels, or anywhere your guests are. Guests can book instantly while you stay in control of your schedule.
+        - generic [ref=f14e164]:
+          - generic [ref=f14e165]:
+            - paragraph [ref=f14e166]: "3"
+            - img [ref=f14e168]:
+              - generic [ref=f14e169]:
+                - generic "Facebook" [ref=f14e176]
+                - generic "Instagram" [ref=f14e218]
+            - paragraph [ref=f14e278]: Turn on marketing
+          - paragraph [ref=f14e280]: Run automated ads, create discount codes, connect to marketplaces. Built-in tools that bring guests in without the manual work.
+        - generic [ref=f14e281]:
+          - generic [ref=f14e282]:
+            - paragraph [ref=f14e283]: "4"
+            - img "Notification card showing a new booking for a Pizza Making Class priced at $35, with hands preparing dough in a small photo." [ref=f14e284]
+            - paragraph [ref=f14e285]: Get paid and grow
+          - paragraph [ref=f14e287]: Process payments, track revenue, see what's working. Everything you need to run and grow your business in one place.
+      - generic [ref=f14e288]:
+        - generic [ref=f14e289]:
+          - generic [ref=f14e290]:
+            - paragraph [ref=f14e295]: Try for free
+            - paragraph [ref=f14e296]: Try Understory with all features unlocked. No card required.
+          - generic [ref=f14e297]:
+            - paragraph [ref=f14e302]: Cancel anytime
+            - paragraph [ref=f14e303]: Change your mind if it's not right for you.
+        - generic [ref=f14e304]:
+          - generic [ref=f14e305]:
+            - paragraph [ref=f14e306]: Ready to try Understory?
+            - paragraph [ref=f14e307]: Get your first 50 bookings for free and try Understory risk‑free.
+          - link "Try for free" [ref=f14e308] [cursor=pointer]:
+            - /url: https://preview.understory.io/
+    - generic [ref=f14e315]:
+      - generic [ref=f14e316]:
+        - paragraph [ref=f14e318]: Related Features
+        - heading "Everything you need to manage & grow your business" [level=2] [ref=f14e319]
+      - generic [ref=f14e320]:
+        - generic [ref=f14e321]:
+          - img "credit card and plus icon" [ref=f14e322]
+          - paragraph [ref=f14e323]: Payment processing
+          - paragraph [ref=f14e324]: Accept bookings and payments in one seamless flow.
+          - link "Learn more" [ref=f14e325] [cursor=pointer]:
+            - /url: /payments
+        - generic [ref=f14e328]:
+          - img "speech bubbles icon" [ref=f14e329]
+          - paragraph [ref=f14e330]: Automated Communications
+          - paragraph [ref=f14e331]: When bookings change, guests get updated automatically.
+          - link "Learn more" [ref=f14e332] [cursor=pointer]:
+            - /url: /guest-communication
+        - generic [ref=f14e335]:
+          - img "add to calendar bookings icon" [ref=f14e336]
+          - paragraph [ref=f14e337]: Always updated booking calendar
+          - paragraph [ref=f14e338]: Your calendar updates instantly when bookings are added, edited, or canceled.
+          - link "Learn more" [ref=f14e339] [cursor=pointer]:
+            - /url: /resource-management
+    - generic [ref=f14e346]:
+      - generic [ref=f14e347]:
+        - paragraph [ref=f14e349]: FAQs
+        - heading "Here to help" [level=2] [ref=f14e350]
+      - generic [ref=f14e351]:
+        - generic [ref=f14e352]:
+          - button [ref=f14e353] [cursor=pointer]:
+            - paragraph [ref=f14e354]: What exactly does Understory do?
+          - generic "What exactly does Understory do?" [ref=f14e359]:
+            - list [ref=f14e361]:
+              - listitem [ref=f14e362]:
+                - paragraph [ref=f14e364]: Over 1000 experience businesses – from tour guides to tasting classes – use Understory to boost bookings and revenue, save hours on admin, and deliver seamless guest experiences. Our all-in-one system handles bookings, payments, and marketing, so you can spend less time behind a screen and more time doing what you love – while growing your business.
+        - button [ref=f14e366] [cursor=pointer]:
+          - paragraph [ref=f14e367]: How much does it cost?
+        - button [ref=f14e373] [cursor=pointer]:
+          - paragraph [ref=f14e374]: Which website systems does Understory work with?
+        - button [ref=f14e380] [cursor=pointer]:
+          - paragraph [ref=f14e381]: Will this help me get more bookings?
+        - button [ref=f14e387] [cursor=pointer]:
+          - paragraph [ref=f14e388]: How is Understory different from other booking systems?
+        - button [ref=f14e394] [cursor=pointer]:
+          - paragraph [ref=f14e395]: What payment solutions can I offer my guests?
+        - button [ref=f14e401] [cursor=pointer]:
+          - paragraph [ref=f14e402]: How quickly can I get started with Understory?
+        - button [ref=f14e408] [cursor=pointer]:
+          - paragraph [ref=f14e409]: Can I use Understory on my phone?
+        - button [ref=f14e415] [cursor=pointer]:
+          - paragraph [ref=f14e416]: What if I find out that Understory is not the right fit?
+  - contentinfo [ref=f14e421]:
+    - generic [ref=f14e426]:
+      - generic [ref=f14e427]:
+        - generic [ref=f14e428]:
+          - generic [ref=f14e429]:
+            - generic "understory.io" [ref=f14e430]
+            - generic [ref=f14e442]:
+              - link "linkedin" [ref=f14e443] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/understoryio/
+              - link "instagram" [ref=f14e447] [cursor=pointer]:
+                - /url: https://instagram.com/understoryofficial
+          - generic [ref=f14e451]:
+            - paragraph [ref=f14e452]: Get tips for your experiences
+            - form "Email Form" [ref=f14e454]:
+              - textbox "Enter your email" [ref=f14e455]
+              - button "Count me in" [ref=f14e456] [cursor=pointer]
+              - link "Count me in" [ref=f14e457] [cursor=pointer]:
+                - /url: "#"
+        - generic [ref=f14e460]:
+          - generic [ref=f14e461]:
+            - paragraph [ref=f14e462]: Booking system
+            - generic [ref=f14e463]:
+              - link "Booking management" [ref=f14e464] [cursor=pointer]:
+                - /url: /booking-management
+              - link "Take bookings" [ref=f14e465] [cursor=pointer]:
+                - /url: /take-bookings
+              - link "Guest communication" [ref=f14e466] [cursor=pointer]:
+                - /url: /guest-communication
+              - link "Resource management" [ref=f14e467] [cursor=pointer]:
+                - /url: /resource-management
+              - link "Event scheduling & ops" [ref=f14e468] [cursor=pointer]:
+                - /url: /event-scheduling-operations
+              - link "Integrations" [ref=f14e469] [cursor=pointer]:
+                - /url: /integrations
+              - link "Reporting & insights" [ref=f14e470] [cursor=pointer]:
+                - /url: /reporting-business-insights
+              - link "Gift cards" [ref=f14e471] [cursor=pointer]:
+                - /url: /gift-cards
+              - link "Ticketing" [ref=f14e472] [cursor=pointer]:
+                - /url: /ticketing
+              - link "Payments & invoices" [ref=f14e473] [cursor=pointer]:
+                - /url: /payments
+          - generic [ref=f14e474]:
+            - paragraph [ref=f14e475]: Marketing
+            - generic [ref=f14e476]:
+              - link "Overview" [ref=f14e477] [cursor=pointer]:
+                - /url: /overview
+              - link "Google Ads" [ref=f14e478] [cursor=pointer]:
+                - /url: /google-ads
+              - link "Meta Ads" [ref=f14e479] [cursor=pointer]:
+                - /url: /meta-ads
+              - link "Websites" [ref=f14e480] [cursor=pointer]:
+                - /url: /websites
+              - link "Reviews" [ref=f14e481] [cursor=pointer]:
+                - /url: /reviews
+              - link "Marketplaces" [ref=f14e482] [cursor=pointer]:
+                - /url: /marketplaces
+          - generic [ref=f14e483]:
+            - paragraph [ref=f14e484]: Company
+            - link "Careers" [ref=f14e486] [cursor=pointer]:
+              - /url: https://people.understory.io/
+            - paragraph [ref=f14e487]: Resources
+            - generic [ref=f14e488]:
+              - link "About us" [ref=f14e489] [cursor=pointer]:
+                - /url: /about-new
+              - link "Developer platform" [ref=f14e490] [cursor=pointer]:
+                - /url: https://developer.understory.io/
+              - link "Help center" [ref=f14e491] [cursor=pointer]:
+                - /url: https://help.understory.io/en/
+              - link "Watch demo" [ref=f14e492] [cursor=pointer]:
+                - /url: /watch-understory-in-action
+              - link "Support" [ref=f14e493] [cursor=pointer]:
+                - /url: /support
+              - link "Book a demo" [ref=f14e494] [cursor=pointer]:
+                - /url: /book-a-demo
+              - link "Webinar" [ref=f14e495] [cursor=pointer]:
+                - /url: /webinar/26-november-from-popular-to-sold-out-how-to-get-even-more-bookings-for-your-experiences-copy
+              - link "Knowledge" [ref=f14e496] [cursor=pointer]:
+                - /url: /blog
+      - generic [ref=f14e497]:
+        - paragraph [ref=f14e498]: © Understory 2026
+        - generic [ref=f14e499]:
+          - link "Cookie preferences" [ref=f14e500] [cursor=pointer]:
+            - /url: javascript:CookieConsent.renew();
+          - link "Privacy policy" [ref=f14e501] [cursor=pointer]:
+            - /url: /privacy-policy
+          - link "Security" [ref=f14e502] [cursor=pointer]:
+            - /url: https://understory.io/.well-known/security-policy.md
+          - button "Change language" [ref=f14e505] [cursor=pointer]

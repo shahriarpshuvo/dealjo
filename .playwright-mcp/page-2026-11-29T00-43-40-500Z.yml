@@ -1,0 +1,953 @@
+- generic [ref=f24e2]:
+  - banner [ref=f24e3]:
+    - generic [ref=f24e5]:
+      - generic [ref=f24e6]:
+        - link "understory.io" [ref=f24e7] [cursor=pointer]:
+          - /url: /?r=0
+        - navigation [ref=f24e20]:
+          - generic [ref=f24e22]:
+            - button [ref=f24e24] [cursor=pointer]:
+              - link "Booking system" [ref=f24e25]:
+                - /url: /all-in-one-solution
+            - button [ref=f24e27] [cursor=pointer]:
+              - link "Marketing" [ref=f24e28]:
+                - /url: /overview
+            - button [ref=f24e30] [cursor=pointer]:
+              - paragraph [ref=f24e31]: Made for
+            - link "Pricing" [ref=f24e32] [cursor=pointer]:
+              - /url: /pricing
+      - generic [ref=f24e33]:
+        - link "Login" [ref=f24e35] [cursor=pointer]:
+          - /url: https://backoffice.understory.io/login?language=en
+        - link "Book a demo" [ref=f24e39] [cursor=pointer]:
+          - /url: /book-a-demo
+        - link "Try for free" [ref=f24e42] [cursor=pointer]:
+          - /url: https://preview.understory.io/
+  - main [ref=f24e45]:
+    - generic [ref=f24e52]:
+      - generic [ref=f24e53]:
+        - paragraph [ref=f24e55]: Marketplace integrations
+        - heading "Fill the seats you can’t fill on your own" [level=1] [ref=f24e56]
+      - generic [ref=f24e57]:
+        - paragraph [ref=f24e58]: Connect GetYourGuide, Viator, and Tripadvisor to Understory and reach travelers where they’re already booking, without double bookings or extra admin.
+        - generic [ref=f24e59]:
+          - link "Get started" [ref=f24e60] [cursor=pointer]:
+            - /url: https://backoffice.understory…o/admin/integrations
+          - link "Talk to our team" [ref=f24e72] [cursor=pointer]:
+            - /url: /book-a-demo
+        - generic [ref=f24e75]:
+          - paragraph [ref=f24e80]: Find guests you wouldn’t reach on your own
+          - paragraph [ref=f24e85]: All bookings in one calendar
+          - paragraph [ref=f24e90]: No more double bookings
+    - list [ref=f24e99]:
+      - listitem [ref=f24e100]:
+        - paragraph [ref=f24e102]: Trusted by 1000+ experience businesses across Europe
+    - generic [ref=f24e121]:
+      - heading "Some seats are just harder to fill" [level=2] [ref=f24e122]
+      - paragraph [ref=f24e123]:
+        - generic [ref=f24e124]:
+          - generic [ref=f24e125]: I
+          - generic [ref=f24e126]: t
+          - generic [ref=f24e127]: ’
+          - generic [ref=f24e128]: s
+        - generic [ref=f24e129]:
+          - generic [ref=f24e130]: T
+          - generic [ref=f24e131]: u
+          - generic [ref=f24e132]: e
+          - generic [ref=f24e133]: s
+          - generic [ref=f24e134]: d
+          - generic [ref=f24e135]: a
+          - generic [ref=f24e136]: "y"
+        - generic [ref=f24e137]:
+          - generic [ref=f24e138]: a
+          - generic [ref=f24e139]: f
+          - generic [ref=f24e140]: t
+          - generic [ref=f24e141]: e
+          - generic [ref=f24e142]: r
+          - generic [ref=f24e143]: "n"
+          - generic [ref=f24e144]: o
+          - generic [ref=f24e145]: o
+          - generic [ref=f24e146]: "n"
+          - generic [ref=f24e147]: .
+        - generic [ref=f24e148]:
+          - generic [ref=f24e149]: "Y"
+          - generic [ref=f24e150]: o
+          - generic [ref=f24e151]: u
+        - generic [ref=f24e152]:
+          - generic [ref=f24e153]: s
+          - generic [ref=f24e154]: t
+          - generic [ref=f24e155]: i
+          - generic [ref=f24e156]: l
+          - generic [ref=f24e157]: l
+        - generic [ref=f24e158]:
+          - generic [ref=f24e159]: h
+          - generic [ref=f24e160]: a
+          - generic [ref=f24e161]: v
+          - generic [ref=f24e162]: e
+        - generic [ref=f24e163]:
+          - generic [ref=f24e164]: s
+          - generic [ref=f24e165]: i
+          - generic [ref=f24e166]: x
+        - generic [ref=f24e167]:
+          - generic [ref=f24e168]: s
+          - generic [ref=f24e169]: p
+          - generic [ref=f24e170]: o
+          - generic [ref=f24e171]: t
+          - generic [ref=f24e172]: s
+        - generic [ref=f24e173]:
+          - generic [ref=f24e174]: l
+          - generic [ref=f24e175]: e
+          - generic [ref=f24e176]: f
+          - generic [ref=f24e177]: t
+        - generic [ref=f24e178]:
+          - generic [ref=f24e179]: t
+          - generic [ref=f24e180]: o
+        - generic [ref=f24e181]:
+          - generic [ref=f24e182]: f
+          - generic [ref=f24e183]: i
+          - generic [ref=f24e184]: l
+          - generic [ref=f24e185]: l
+        - generic [ref=f24e186]:
+          - generic [ref=f24e187]: f
+          - generic [ref=f24e188]: o
+          - generic [ref=f24e189]: r
+        - generic [ref=f24e190]:
+          - generic [ref=f24e191]: t
+          - generic [ref=f24e192]: o
+          - generic [ref=f24e193]: m
+          - generic [ref=f24e194]: o
+          - generic [ref=f24e195]: r
+          - generic [ref=f24e196]: r
+          - generic [ref=f24e197]: o
+          - generic [ref=f24e198]: w
+          - generic [ref=f24e199]: ’
+          - generic [ref=f24e200]: s
+        - generic [ref=f24e201]:
+          - generic [ref=f24e202]: e
+          - generic [ref=f24e203]: x
+          - generic [ref=f24e204]: p
+          - generic [ref=f24e205]: e
+          - generic [ref=f24e206]: r
+          - generic [ref=f24e207]: i
+          - generic [ref=f24e208]: e
+          - generic [ref=f24e209]: "n"
+          - generic [ref=f24e210]: c
+          - generic [ref=f24e211]: e
+          - generic [ref=f24e212]: .
+        - generic: ‍
+        - generic [ref=f24e213]:
+          - generic [ref=f24e214]: "Y"
+          - generic [ref=f24e215]: o
+          - generic [ref=f24e216]: u
+          - generic [ref=f24e217]: r
+        - generic [ref=f24e218]:
+          - generic [ref=f24e219]: g
+          - generic [ref=f24e220]: u
+          - generic [ref=f24e221]: i
+          - generic [ref=f24e222]: d
+          - generic [ref=f24e223]: e
+        - generic [ref=f24e224]:
+          - generic [ref=f24e225]: i
+          - generic [ref=f24e226]: s
+        - generic [ref=f24e227]:
+          - generic [ref=f24e228]: r
+          - generic [ref=f24e229]: e
+          - generic [ref=f24e230]: a
+          - generic [ref=f24e231]: d
+          - generic [ref=f24e232]: "y"
+          - generic [ref=f24e233]: .
+        - generic [ref=f24e234]:
+          - generic [ref=f24e235]: T
+          - generic [ref=f24e236]: h
+          - generic [ref=f24e237]: e
+        - generic [ref=f24e238]:
+          - generic [ref=f24e239]: e
+          - generic [ref=f24e240]: x
+          - generic [ref=f24e241]: p
+          - generic [ref=f24e242]: e
+          - generic [ref=f24e243]: r
+          - generic [ref=f24e244]: i
+          - generic [ref=f24e245]: e
+          - generic [ref=f24e246]: "n"
+          - generic [ref=f24e247]: c
+          - generic [ref=f24e248]: e
+        - generic [ref=f24e249]:
+          - generic [ref=f24e250]: i
+          - generic [ref=f24e251]: s
+        - generic [ref=f24e252]:
+          - generic [ref=f24e253]: h
+          - generic [ref=f24e254]: a
+          - generic [ref=f24e255]: p
+          - generic [ref=f24e256]: p
+          - generic [ref=f24e257]: e
+          - generic [ref=f24e258]: "n"
+          - generic [ref=f24e259]: i
+          - generic [ref=f24e260]: "n"
+          - generic [ref=f24e261]: g
+        - generic [ref=f24e262]:
+          - generic [ref=f24e263]: a
+          - generic [ref=f24e264]: "n"
+          - generic [ref=f24e265]: "y"
+          - generic [ref=f24e266]: w
+          - generic [ref=f24e267]: a
+          - generic [ref=f24e268]: "y"
+          - generic [ref=f24e269]: .
+        - generic [ref=f24e270]:
+          - generic [ref=f24e271]: I
+          - generic [ref=f24e272]: f
+        - generic [ref=f24e273]:
+          - generic [ref=f24e274]: "n"
+          - generic [ref=f24e275]: o
+        - generic [ref=f24e276]:
+          - generic [ref=f24e277]: o
+          - generic [ref=f24e278]: "n"
+          - generic [ref=f24e279]: e
+        - generic [ref=f24e280]:
+          - generic [ref=f24e281]: b
+          - generic [ref=f24e282]: o
+          - generic [ref=f24e283]: o
+          - generic [ref=f24e284]: k
+          - generic [ref=f24e285]: s
+        - generic [ref=f24e286]:
+          - generic [ref=f24e287]: t
+          - generic [ref=f24e288]: h
+          - generic [ref=f24e289]: e
+          - generic [ref=f24e290]: m
+          - generic [ref=f24e291]: ","
+        - generic [ref=f24e292]:
+          - generic [ref=f24e293]: t
+          - generic [ref=f24e294]: h
+          - generic [ref=f24e295]: a
+          - generic [ref=f24e296]: t
+        - generic [ref=f24e297]:
+          - generic [ref=f24e298]: r
+          - generic [ref=f24e299]: e
+          - generic [ref=f24e300]: v
+          - generic [ref=f24e301]: e
+          - generic [ref=f24e302]: "n"
+          - generic [ref=f24e303]: u
+          - generic [ref=f24e304]: e
+        - generic [ref=f24e305]:
+          - generic [ref=f24e306]: i
+          - generic [ref=f24e307]: s
+        - generic [ref=f24e308]:
+          - generic [ref=f24e309]: g
+          - generic [ref=f24e310]: o
+          - generic [ref=f24e311]: "n"
+          - generic [ref=f24e312]: e
+          - generic [ref=f24e313]: .
+        - generic: ‍
+        - generic [ref=f24e314]:
+          - generic [ref=f24e315]: G
+          - generic [ref=f24e316]: e
+          - generic [ref=f24e317]: t
+          - generic [ref=f24e318]: "Y"
+          - generic [ref=f24e319]: o
+          - generic [ref=f24e320]: u
+          - generic [ref=f24e321]: r
+          - generic [ref=f24e322]: G
+          - generic [ref=f24e323]: u
+          - generic [ref=f24e324]: i
+          - generic [ref=f24e325]: d
+          - generic [ref=f24e326]: e
+        - generic [ref=f24e327]:
+          - generic [ref=f24e328]: a
+          - generic [ref=f24e329]: "n"
+          - generic [ref=f24e330]: d
+        - generic [ref=f24e331]:
+          - generic [ref=f24e332]: V
+          - generic [ref=f24e333]: i
+          - generic [ref=f24e334]: a
+          - generic [ref=f24e335]: t
+          - generic [ref=f24e336]: o
+          - generic [ref=f24e337]: r
+        - generic [ref=f24e338]:
+          - generic [ref=f24e339]: h
+          - generic [ref=f24e340]: e
+          - generic [ref=f24e341]: l
+          - generic [ref=f24e342]: p
+        - generic [ref=f24e343]:
+          - generic [ref=f24e344]: p
+          - generic [ref=f24e345]: u
+          - generic [ref=f24e346]: t
+        - generic [ref=f24e347]:
+          - generic [ref=f24e348]: t
+          - generic [ref=f24e349]: h
+          - generic [ref=f24e350]: o
+          - generic [ref=f24e351]: s
+          - generic [ref=f24e352]: e
+        - generic [ref=f24e353]:
+          - generic [ref=f24e354]: s
+          - generic [ref=f24e355]: p
+          - generic [ref=f24e356]: o
+          - generic [ref=f24e357]: t
+          - generic [ref=f24e358]: s
+        - generic [ref=f24e359]:
+          - generic [ref=f24e360]: i
+          - generic [ref=f24e361]: "n"
+        - generic [ref=f24e362]:
+          - generic [ref=f24e363]: f
+          - generic [ref=f24e364]: r
+          - generic [ref=f24e365]: o
+          - generic [ref=f24e366]: "n"
+          - generic [ref=f24e367]: t
+        - generic [ref=f24e368]:
+          - generic [ref=f24e369]: o
+          - generic [ref=f24e370]: f
+        - generic [ref=f24e371]:
+          - generic [ref=f24e372]: t
+          - generic [ref=f24e373]: r
+          - generic [ref=f24e374]: a
+          - generic [ref=f24e375]: v
+          - generic [ref=f24e376]: e
+          - generic [ref=f24e377]: l
+          - generic [ref=f24e378]: e
+          - generic [ref=f24e379]: r
+          - generic [ref=f24e380]: s
+        - generic [ref=f24e381]:
+          - generic [ref=f24e382]: w
+          - generic [ref=f24e383]: h
+          - generic [ref=f24e384]: o
+        - generic [ref=f24e385]:
+          - generic [ref=f24e386]: a
+          - generic [ref=f24e387]: r
+          - generic [ref=f24e388]: e
+        - generic [ref=f24e389]:
+          - generic [ref=f24e390]: a
+          - generic [ref=f24e391]: l
+          - generic [ref=f24e392]: r
+          - generic [ref=f24e393]: e
+          - generic [ref=f24e394]: a
+          - generic [ref=f24e395]: d
+          - generic [ref=f24e396]: "y"
+        - generic [ref=f24e397]:
+          - generic [ref=f24e398]: l
+          - generic [ref=f24e399]: o
+          - generic [ref=f24e400]: o
+          - generic [ref=f24e401]: k
+          - generic [ref=f24e402]: i
+          - generic [ref=f24e403]: "n"
+          - generic [ref=f24e404]: g
+        - generic [ref=f24e405]:
+          - generic [ref=f24e406]: f
+          - generic [ref=f24e407]: o
+          - generic [ref=f24e408]: r
+        - generic [ref=f24e409]:
+          - generic [ref=f24e410]: s
+          - generic [ref=f24e411]: o
+          - generic [ref=f24e412]: m
+          - generic [ref=f24e413]: e
+          - generic [ref=f24e414]: t
+          - generic [ref=f24e415]: h
+          - generic [ref=f24e416]: i
+          - generic [ref=f24e417]: "n"
+          - generic [ref=f24e418]: g
+        - generic [ref=f24e419]:
+          - generic [ref=f24e420]: t
+          - generic [ref=f24e421]: o
+        - generic [ref=f24e422]:
+          - generic [ref=f24e423]: d
+          - generic [ref=f24e424]: o
+          - generic [ref=f24e425]: .
+        - generic: ‍
+        - generic [ref=f24e426]:
+          - generic [ref=f24e427]: C
+          - generic [ref=f24e428]: o
+          - generic [ref=f24e429]: "n"
+          - generic [ref=f24e430]: "n"
+          - generic [ref=f24e431]: e
+          - generic [ref=f24e432]: c
+          - generic [ref=f24e433]: t
+        - generic [ref=f24e434]:
+          - generic [ref=f24e435]: t
+          - generic [ref=f24e436]: h
+          - generic [ref=f24e437]: e
+          - generic [ref=f24e438]: m
+        - generic [ref=f24e439]:
+          - generic [ref=f24e440]: t
+          - generic [ref=f24e441]: o
+        - generic [ref=f24e442]:
+          - generic [ref=f24e443]: U
+          - generic [ref=f24e444]: "n"
+          - generic [ref=f24e445]: d
+          - generic [ref=f24e446]: e
+          - generic [ref=f24e447]: r
+          - generic [ref=f24e448]: s
+          - generic [ref=f24e449]: t
+          - generic [ref=f24e450]: o
+          - generic [ref=f24e451]: r
+          - generic [ref=f24e452]: "y"
+          - generic [ref=f24e453]: ","
+        - generic [ref=f24e454]:
+          - generic [ref=f24e455]: a
+          - generic [ref=f24e456]: "n"
+          - generic [ref=f24e457]: d
+        - generic [ref=f24e458]:
+          - generic [ref=f24e459]: "y"
+          - generic [ref=f24e460]: o
+          - generic [ref=f24e461]: u
+          - generic [ref=f24e462]: r
+        - generic [ref=f24e463]:
+          - generic [ref=f24e464]: b
+          - generic [ref=f24e465]: o
+          - generic [ref=f24e466]: o
+          - generic [ref=f24e467]: k
+          - generic [ref=f24e468]: i
+          - generic [ref=f24e469]: "n"
+          - generic [ref=f24e470]: g
+          - generic [ref=f24e471]: s
+        - generic [ref=f24e472]:
+          - generic [ref=f24e473]: a
+          - generic [ref=f24e474]: "n"
+          - generic [ref=f24e475]: d
+        - generic [ref=f24e476]:
+          - generic [ref=f24e477]: a
+          - generic [ref=f24e478]: v
+          - generic [ref=f24e479]: a
+          - generic [ref=f24e480]: i
+          - generic [ref=f24e481]: l
+          - generic [ref=f24e482]: a
+          - generic [ref=f24e483]: b
+          - generic [ref=f24e484]: i
+          - generic [ref=f24e485]: l
+          - generic [ref=f24e486]: i
+          - generic [ref=f24e487]: t
+          - generic [ref=f24e488]: "y"
+        - generic [ref=f24e489]:
+          - generic [ref=f24e490]: s
+          - generic [ref=f24e491]: t
+          - generic [ref=f24e492]: a
+          - generic [ref=f24e493]: "y"
+        - generic [ref=f24e494]:
+          - generic [ref=f24e495]: i
+          - generic [ref=f24e496]: "n"
+        - generic [ref=f24e497]:
+          - generic [ref=f24e498]: s
+          - generic [ref=f24e499]: "y"
+          - generic [ref=f24e500]: "n"
+          - generic [ref=f24e501]: c
+        - generic [ref=f24e502]:
+          - generic [ref=f24e503]: a
+          - generic [ref=f24e504]: u
+          - generic [ref=f24e505]: t
+          - generic [ref=f24e506]: o
+          - generic [ref=f24e507]: m
+          - generic [ref=f24e508]: a
+          - generic [ref=f24e509]: t
+          - generic [ref=f24e510]: i
+          - generic [ref=f24e511]: c
+          - generic [ref=f24e512]: a
+          - generic [ref=f24e513]: l
+          - generic [ref=f24e514]: l
+          - generic [ref=f24e515]: "y"
+          - generic [ref=f24e516]: .
+        - generic [ref=f24e517]:
+          - generic [ref=f24e518]: M
+          - generic [ref=f24e519]: o
+          - generic [ref=f24e520]: r
+          - generic [ref=f24e521]: e
+        - generic [ref=f24e522]:
+          - generic [ref=f24e523]: c
+          - generic [ref=f24e524]: h
+          - generic [ref=f24e525]: a
+          - generic [ref=f24e526]: "n"
+          - generic [ref=f24e527]: c
+          - generic [ref=f24e528]: e
+          - generic [ref=f24e529]: s
+        - generic [ref=f24e530]:
+          - generic [ref=f24e531]: t
+          - generic [ref=f24e532]: o
+        - generic [ref=f24e533]:
+          - generic [ref=f24e534]: f
+          - generic [ref=f24e535]: i
+          - generic [ref=f24e536]: l
+          - generic [ref=f24e537]: l
+        - generic [ref=f24e538]:
+          - generic [ref=f24e539]: "y"
+          - generic [ref=f24e540]: o
+          - generic [ref=f24e541]: u
+          - generic [ref=f24e542]: r
+        - generic [ref=f24e543]:
+          - generic [ref=f24e544]: s
+          - generic [ref=f24e545]: e
+          - generic [ref=f24e546]: a
+          - generic [ref=f24e547]: t
+          - generic [ref=f24e548]: s
+          - generic [ref=f24e549]: ","
+        - generic [ref=f24e550]:
+          - generic [ref=f24e551]: w
+          - generic [ref=f24e552]: i
+          - generic [ref=f24e553]: t
+          - generic [ref=f24e554]: h
+          - generic [ref=f24e555]: o
+          - generic [ref=f24e556]: u
+          - generic [ref=f24e557]: t
+        - generic [ref=f24e558]:
+          - generic [ref=f24e559]: m
+          - generic [ref=f24e560]: o
+          - generic [ref=f24e561]: r
+          - generic [ref=f24e562]: e
+        - generic [ref=f24e563]:
+          - generic [ref=f24e564]: a
+          - generic [ref=f24e565]: d
+          - generic [ref=f24e566]: m
+          - generic [ref=f24e567]: i
+          - generic [ref=f24e568]: "n"
+        - generic [ref=f24e569]:
+          - generic [ref=f24e570]: o
+          - generic [ref=f24e571]: r
+        - generic [ref=f24e572]:
+          - generic [ref=f24e573]: d
+          - generic [ref=f24e574]: o
+          - generic [ref=f24e575]: u
+          - generic [ref=f24e576]: b
+          - generic [ref=f24e577]: l
+          - generic [ref=f24e578]: e
+        - generic [ref=f24e579]:
+          - generic [ref=f24e580]: b
+          - generic [ref=f24e581]: o
+          - generic [ref=f24e582]: o
+          - generic [ref=f24e583]: k
+          - generic [ref=f24e584]: i
+          - generic [ref=f24e585]: "n"
+          - generic [ref=f24e586]: g
+          - generic [ref=f24e587]: s
+          - generic [ref=f24e588]: .
+    - generic [ref=f24e594]:
+      - paragraph [ref=f24e596]: Why use Understory
+      - generic [ref=f24e597]:
+        - heading "You don’t need more tools. You need one system that works." [level=2] [ref=f24e598]
+        - paragraph [ref=f24e599]: Your booking engine, calendar, website, marketing, and marketplace channels shouldn’t live in separate systems.‍With Understory, they work together in one place. That means fewer integrations to maintain, less manual work, and a clearer view of where your bookings come from.
+    - generic [ref=f24e606]:
+      - generic [ref=f24e607]:
+        - generic [ref=f24e608]:
+          - paragraph [ref=f24e610]: How it works
+          - heading "More bookings. Less calendar chaos." [level=2] [ref=f24e611]
+        - link "Get started" [ref=f24e613] [cursor=pointer]:
+          - /url: https://backoffice.understory.io/admin/integrations
+      - generic [ref=f24e625]:
+        - generic [ref=f24e627]:
+          - heading "Step 1" [level=3] [ref=f24e628]
+          - generic [ref=f24e629]:
+            - paragraph [ref=f24e630]: Connect your favorite marketplace.
+            - paragraph [ref=f24e631]: Link GetYourGuide, Viator, or Tripadvisor to Understory.
+        - generic [ref=f24e633]:
+          - heading "Step 2" [level=3] [ref=f24e634]
+          - generic [ref=f24e635]:
+            - paragraph [ref=f24e636]: One calendar runs the show.
+            - paragraph [ref=f24e637]: Wherever a guest books, the booking lands in the same place. Your Understory calendar is always the full picture.
+        - generic [ref=f24e639]:
+          - heading "Step 3" [level=3] [ref=f24e640]
+          - generic [ref=f24e641]:
+            - paragraph [ref=f24e642]: Sell every seat without worrying about double bookings.
+            - paragraph [ref=f24e643]: A seat can only sell once, so you can put your full calendar on sale instead of holding spots back.
+    - generic [ref=f24e648]:
+      - generic [ref=f24e650]:
+        - paragraph [ref=f24e652]: Be where guests book
+        - heading "Connect to GetYourGuide, Viator and more" [level=2] [ref=f24e653]
+      - list [ref=f24e655]:
+        - group "1 / 12" [ref=f24e656]:
+          - generic [ref=f24e657]:
+            - paragraph [ref=f24e658]: GetYourGuide
+            - paragraph [ref=f24e659]: Reach travelers looking for experiences
+        - group "2 / 12" [ref=f24e660]:
+          - generic [ref=f24e661]:
+            - paragraph [ref=f24e662]: Tripadvisor
+            - paragraph [ref=f24e663]: Get discovered while travelers plan their trip
+        - group "3 / 12" [ref=f24e664]:
+          - generic [ref=f24e665]:
+            - paragraph [ref=f24e666]: Viator
+            - paragraph [ref=f24e667]: Sell your experiences to travelers worldwide
+        - group "4 / 12" [ref=f24e668]:
+          - generic [ref=f24e669]:
+            - paragraph [ref=f24e670]: GetYourGuide
+            - paragraph [ref=f24e671]: Reach travelers looking for experiences
+        - group "5 / 12" [ref=f24e672]:
+          - generic [ref=f24e673]:
+            - paragraph [ref=f24e674]: Tripadvisor
+            - paragraph [ref=f24e675]: Get discovered while travelers plan their trip
+        - group "6 / 12" [ref=f24e676]:
+          - generic [ref=f24e677]:
+            - paragraph [ref=f24e678]: Viator
+            - paragraph [ref=f24e679]: Sell your experiences to travelers worldwide
+        - group "7 / 12" [ref=f24e680]:
+          - generic [ref=f24e681]:
+            - paragraph [ref=f24e682]: GetYourGuide
+            - paragraph [ref=f24e683]: Reach travelers looking for experiences
+        - group "8 / 12" [ref=f24e684]:
+          - generic [ref=f24e685]:
+            - paragraph [ref=f24e686]: Tripadvisor
+            - paragraph [ref=f24e687]: Get discovered while travelers plan their trip
+        - group "9 / 12" [ref=f24e688]:
+          - generic [ref=f24e689]:
+            - paragraph [ref=f24e690]: Viator
+            - paragraph [ref=f24e691]: Sell your experiences to travelers worldwide
+        - group "10 / 12" [ref=f24e692]:
+          - generic [ref=f24e693]:
+            - paragraph [ref=f24e694]: GetYourGuide
+            - paragraph [ref=f24e695]: Reach travelers looking for experiences
+        - group "11 / 12" [ref=f24e696]:
+          - generic [ref=f24e697]:
+            - paragraph [ref=f24e698]: Tripadvisor
+            - paragraph [ref=f24e699]: Get discovered while travelers plan their trip
+        - group "12 / 12" [ref=f24e700]:
+          - generic [ref=f24e701]:
+            - paragraph [ref=f24e702]: Viator
+            - paragraph [ref=f24e703]: Sell your experiences to travelers worldwide
+        - group "1 / 12" [ref=f24e704]:
+          - generic [ref=f24e705]:
+            - paragraph [ref=f24e706]: GetYourGuide
+            - paragraph [ref=f24e707]: Reach travelers looking for experiences
+        - group "2 / 12" [ref=f24e708]:
+          - generic [ref=f24e709]:
+            - paragraph [ref=f24e710]: Tripadvisor
+            - paragraph [ref=f24e711]: Get discovered while travelers plan their trip
+        - group "3 / 12" [ref=f24e712]:
+          - generic [ref=f24e713]:
+            - paragraph [ref=f24e714]: Viator
+            - paragraph [ref=f24e715]: Sell your experiences to travelers worldwide
+        - group "4 / 12" [ref=f24e716]:
+          - generic [ref=f24e717]:
+            - paragraph [ref=f24e718]: GetYourGuide
+            - paragraph [ref=f24e719]: Reach travelers looking for experiences
+        - group "5 / 12" [ref=f24e720]:
+          - generic [ref=f24e721]:
+            - paragraph [ref=f24e722]: Tripadvisor
+            - paragraph [ref=f24e723]: Get discovered while travelers plan their trip
+        - group "6 / 12" [ref=f24e724]:
+          - generic [ref=f24e725]:
+            - paragraph [ref=f24e726]: Viator
+            - paragraph [ref=f24e727]: Sell your experiences to travelers worldwide
+        - group "7 / 12" [ref=f24e728]:
+          - generic [ref=f24e729]:
+            - paragraph [ref=f24e730]: GetYourGuide
+            - paragraph [ref=f24e731]: Reach travelers looking for experiences
+        - group "8 / 12" [ref=f24e732]:
+          - generic [ref=f24e733]:
+            - paragraph [ref=f24e734]: Tripadvisor
+            - paragraph [ref=f24e735]: Get discovered while travelers plan their trip
+        - group "9 / 12" [ref=f24e736]:
+          - generic [ref=f24e737]:
+            - paragraph [ref=f24e738]: Viator
+            - paragraph [ref=f24e739]: Sell your experiences to travelers worldwide
+        - group "10 / 12" [ref=f24e740]:
+          - generic [ref=f24e741]:
+            - paragraph [ref=f24e742]: GetYourGuide
+            - paragraph [ref=f24e743]: Reach travelers looking for experiences
+        - group "11 / 12" [ref=f24e744]:
+          - generic [ref=f24e745]:
+            - paragraph [ref=f24e746]: Tripadvisor
+            - paragraph [ref=f24e747]: Get discovered while travelers plan their trip
+        - group "12 / 12" [ref=f24e748]:
+          - generic [ref=f24e749]:
+            - paragraph [ref=f24e750]: Viator
+            - paragraph [ref=f24e751]: Sell your experiences to travelers worldwide
+        - group "1 / 12" [ref=f24e752]:
+          - generic [ref=f24e753]:
+            - paragraph [ref=f24e754]: GetYourGuide
+            - paragraph [ref=f24e755]: Reach travelers looking for experiences
+        - group "2 / 12" [ref=f24e756]:
+          - generic [ref=f24e757]:
+            - paragraph [ref=f24e758]: Tripadvisor
+            - paragraph [ref=f24e759]: Get discovered while travelers plan their trip
+        - group "3 / 12" [ref=f24e760]:
+          - generic [ref=f24e761]:
+            - paragraph [ref=f24e762]: Viator
+            - paragraph [ref=f24e763]: Sell your experiences to travelers worldwide
+        - group "4 / 12" [ref=f24e764]:
+          - generic [ref=f24e765]:
+            - paragraph [ref=f24e766]: GetYourGuide
+            - paragraph [ref=f24e767]: Reach travelers looking for experiences
+        - group "5 / 12" [ref=f24e768]:
+          - generic [ref=f24e769]:
+            - paragraph [ref=f24e770]: Tripadvisor
+            - paragraph [ref=f24e771]: Get discovered while travelers plan their trip
+        - group "6 / 12" [ref=f24e772]:
+          - generic [ref=f24e773]:
+            - paragraph [ref=f24e774]: Viator
+            - paragraph [ref=f24e775]: Sell your experiences to travelers worldwide
+        - group "7 / 12" [ref=f24e776]:
+          - generic [ref=f24e777]:
+            - paragraph [ref=f24e778]: GetYourGuide
+            - paragraph [ref=f24e779]: Reach travelers looking for experiences
+        - group "8 / 12" [ref=f24e780]:
+          - generic [ref=f24e781]:
+            - paragraph [ref=f24e782]: Tripadvisor
+            - paragraph [ref=f24e783]: Get discovered while travelers plan their trip
+        - group "9 / 12" [ref=f24e784]:
+          - generic [ref=f24e785]:
+            - paragraph [ref=f24e786]: Viator
+            - paragraph [ref=f24e787]: Sell your experiences to travelers worldwide
+        - group "10 / 12" [ref=f24e788]:
+          - generic [ref=f24e789]:
+            - paragraph [ref=f24e790]: GetYourGuide
+            - paragraph [ref=f24e791]: Reach travelers looking for experiences
+        - group "11 / 12" [ref=f24e792]:
+          - generic [ref=f24e793]:
+            - paragraph [ref=f24e794]: Tripadvisor
+            - paragraph [ref=f24e795]: Get discovered while travelers plan their trip
+        - group "12 / 12" [ref=f24e796]:
+          - generic [ref=f24e797]:
+            - paragraph [ref=f24e798]: Viator
+            - paragraph [ref=f24e799]: Sell your experiences to travelers worldwide
+      - generic [ref=f24e800]:
+        - paragraph [ref=f24e801]: GetYourGuide, Viator, Tripadvisor, and more connect straight to your Understory calendar, so your availability is right wherever guests find you. More channels are on the way.
+        - generic [ref=f24e802]:
+          - button "Previous slide" [ref=f24e803] [cursor=pointer]
+          - button "Next slide" [ref=f24e807] [cursor=pointer]
+    - generic [ref=f24e817]:
+      - heading "Commission is expensive. Empty seats are worse." [level=2] [ref=f24e818]
+      - paragraph [ref=f24e819]: Yes, marketplaces take a cut of every booking. But when they fill seats you couldn’t fill yourself, that commission can be worth it.Direct bookings through your website should still be your foundation. You keep the full price and the guest relationship, while marketplaces help fill the gaps.Understory brings both into one system, so you can see where bookings come from and decide where to focus.
+    - generic [ref=f24e824]:
+      - generic [ref=f24e825]:
+        - paragraph [ref=f24e827]: Who it’s for
+        - heading "Marketplace integration is for you if…" [level=2] [ref=f24e828]
+      - generic [ref=f24e829]:
+        - generic [ref=f24e830]:
+          - paragraph [ref=f24e835]: You already sell on at least one marketplace, or you want to start
+          - paragraph [ref=f24e840]: International guests find your experience through a marketplace
+          - paragraph [ref=f24e845]: You run scheduled experiences with set start times
+          - paragraph [ref=f24e850]: You're keeping availability up to date in more than one system today
+          - paragraph [ref=f24e855]: You want more bookings without handing over control of your calendar
+        - generic [ref=f24e856]:
+          - paragraph [ref=f24e861]: Your guests are almost all local and mostly returning
+          - paragraph [ref=f24e866]: Guests book any time you're open, not a fixed start time
+          - paragraph [ref=f24e871]: You only run a handful of departures a season
+          - paragraph [ref=f24e876]: You want someone to build and manage your marketplace listings for you
+    - generic [ref=f24e881]:
+      - generic [ref=f24e882]:
+        - heading "More ways to grow your bookings with Understory" [level=2] [ref=f24e883]
+        - generic [ref=f24e884]: One system - a lot more than just marketplace integrations.
+      - generic [ref=f24e886]:
+        - group "1 / 10" [ref=f24e887] [cursor=pointer]:
+          - generic [ref=f24e893]: Meta Ads
+          - generic [ref=f24e898]: Fill empty spots with bookings, without you lifting a finger.
+        - group "2 / 10" [ref=f24e899] [cursor=pointer]:
+          - generic [ref=f24e906]: Websites
+          - generic [ref=f24e911]: Turn visitors into bookings with a website built for selling experiences.
+        - group "3 / 10" [ref=f24e912] [cursor=pointer]:
+          - generic [ref=f24e919]: Google ads
+          - generic [ref=f24e924]: Put your experience in front of people at the exact moment they're searching for it.
+        - group "5 / 10" [ref=f24e925] [cursor=pointer]:
+          - strong [ref=f24e933]: Reviews
+          - generic [ref=f24e937]: Collect reviews automatically and show new guests why they should choose your experience.
+        - group "6 / 10" [ref=f24e938] [cursor=pointer]:
+          - generic [ref=f24e944]: Meta Ads
+          - generic [ref=f24e949]: Fill empty spots with bookings, without you lifting a finger.
+        - group "7 / 10" [ref=f24e950] [cursor=pointer]:
+          - generic [ref=f24e957]: Websites
+          - generic [ref=f24e962]: Turn visitors into bookings with a convincing website.
+        - group "8 / 10" [ref=f24e963] [cursor=pointer]:
+          - generic [ref=f24e970]: Google ads
+          - generic [ref=f24e975]: Put your experience in front of people at the exact moment they're searching for it.
+        - group "10 / 10" [ref=f24e976] [cursor=pointer]:
+          - strong [ref=f24e984]: Reviews
+          - generic [ref=f24e988]: Put your experience in front of people at the exact moment they're searching for it.
+        - group "1 / 10" [ref=f24e989] [cursor=pointer]:
+          - generic [ref=f24e995]: Meta Ads
+          - generic [ref=f24e1000]: Fill empty spots with bookings, without you lifting a finger.
+        - group "2 / 10" [ref=f24e1001] [cursor=pointer]:
+          - generic [ref=f24e1008]: Websites
+          - generic [ref=f24e1013]: Turn visitors into bookings with a website built for selling experiences.
+        - group "3 / 10" [ref=f24e1014] [cursor=pointer]:
+          - generic [ref=f24e1021]: Google ads
+          - generic [ref=f24e1026]: Put your experience in front of people at the exact moment they're searching for it.
+        - group "5 / 10" [ref=f24e1027] [cursor=pointer]:
+          - strong [ref=f24e1035]: Reviews
+          - generic [ref=f24e1039]: Collect reviews automatically and show new guests why they should choose your experience.
+        - group "6 / 10" [ref=f24e1040] [cursor=pointer]:
+          - generic [ref=f24e1046]: Meta Ads
+          - generic [ref=f24e1051]: Fill empty spots with bookings, without you lifting a finger.
+        - group "7 / 10" [ref=f24e1052] [cursor=pointer]:
+          - generic [ref=f24e1059]: Websites
+          - generic [ref=f24e1064]: Turn visitors into bookings with a convincing website.
+        - group "8 / 10" [ref=f24e1065] [cursor=pointer]:
+          - generic [ref=f24e1072]: Google ads
+          - generic [ref=f24e1077]: Put your experience in front of people at the exact moment they're searching for it.
+        - group "10 / 10" [ref=f24e1078] [cursor=pointer]:
+          - strong [ref=f24e1086]: Reviews
+          - generic [ref=f24e1090]: Put your experience in front of people at the exact moment they're searching for it.
+        - group "1 / 10" [ref=f24e1091] [cursor=pointer]:
+          - generic [ref=f24e1097]: Meta Ads
+          - generic [ref=f24e1102]: Fill empty spots with bookings, without you lifting a finger.
+        - group "2 / 10" [ref=f24e1103] [cursor=pointer]:
+          - generic [ref=f24e1110]: Websites
+          - generic [ref=f24e1115]: Turn visitors into bookings with a website built for selling experiences.
+        - group "3 / 10" [ref=f24e1116] [cursor=pointer]:
+          - generic [ref=f24e1123]: Google ads
+          - generic [ref=f24e1128]: Put your experience in front of people at the exact moment they're searching for it.
+        - group "5 / 10" [ref=f24e1129] [cursor=pointer]:
+          - strong [ref=f24e1137]: Reviews
+          - generic [ref=f24e1141]: Collect reviews automatically and show new guests why they should choose your experience.
+        - group "6 / 10" [ref=f24e1142] [cursor=pointer]:
+          - generic [ref=f24e1148]: Meta Ads
+          - generic [ref=f24e1153]: Fill empty spots with bookings, without you lifting a finger.
+        - group "7 / 10" [ref=f24e1154] [cursor=pointer]:
+          - generic [ref=f24e1161]: Websites
+          - generic [ref=f24e1166]: Turn visitors into bookings with a convincing website.
+        - group "8 / 10" [ref=f24e1167] [cursor=pointer]:
+          - generic [ref=f24e1174]: Google ads
+          - generic [ref=f24e1179]: Put your experience in front of people at the exact moment they're searching for it.
+        - group "10 / 10" [ref=f24e1180] [cursor=pointer]:
+          - strong [ref=f24e1188]: Reviews
+          - generic [ref=f24e1192]: Put your experience in front of people at the exact moment they're searching for it.
+    - generic [ref=f24e1200]:
+      - generic [ref=f24e1201]:
+        - heading [level=2] [ref=f24e1202]:
+          - strong [ref=f24e1203]: Stop leaving bookings on the table
+        - paragraph [ref=f24e1205]: Connect your GetYourGuide, Viator, and Tripadvisor to Understory and make it easier to get found, get booked, and keep everything in sync.
+      - generic [ref=f24e1206]:
+        - paragraph [ref=f24e1211]: Get found where travelers already book
+        - paragraph [ref=f24e1216]: Turn empty seats into bookings
+        - paragraph [ref=f24e1221]: Keep every booking in one calendar
+      - link "Get started" [ref=f24e1223] [cursor=pointer]:
+        - /url: https://backoffice.understory.io/admin/integrations
+    - generic [ref=f24e1239]:
+      - generic [ref=f24e1240]:
+        - paragraph [ref=f24e1242]: FAQs
+        - heading "Answers to your questions" [level=2] [ref=f24e1243]
+      - generic [ref=f24e1244]:
+        - generic [ref=f24e1245]:
+          - button [ref=f24e1246] [cursor=pointer]:
+            - paragraph [ref=f24e1247]: Which marketplaces can I connect to?
+          - generic "Which marketplaces can I connect to?" [ref=f24e1252]:
+            - paragraph [ref=f24e1253]: GetYourGuide, Viator, Tripadvisor, and Truestory today. We’re continuously working on adding more.
+        - generic [ref=f24e1254]:
+          - button [ref=f24e1255] [cursor=pointer]:
+            - paragraph [ref=f24e1256]: Do you manage my marketplace listings?
+          - generic "Do you manage my marketplace listings?" [ref=f24e1261]:
+            - paragraph [ref=f24e1262]: No, and that's on purpose. Your descriptions, photos, prices and commission terms live in the marketplace portal, and they stay there. That's where you decide how your experience is presented and what it costs.What we synchronize is availability and bookings. We connect your Understory calendar to listings that already exist, so your availability is right on every channel and every booking lands in one place.You keep the relationship with the marketplace, and you keep your listings if you ever leave us.
+        - generic [ref=f24e1263]:
+          - button [ref=f24e1264] [cursor=pointer]:
+            - paragraph [ref=f24e1265]: Is there a fee on bookings coming through marketplaces?
+          - generic "Is there a fee on bookings coming through marketplaces?" [ref=f24e1270]:
+            - paragraph [ref=f24e1271]: Yes. We charge a 1.75% fee on bookings you get through GetYourGuide, Viator, and other connected platforms. Bookings through your own website and storefront don’t carry this extra fee. You only pay the standard Understory booking fee.
+        - generic [ref=f24e1272]:
+          - button [ref=f24e1273] [cursor=pointer]:
+            - paragraph [ref=f24e1274]: I use Bokun or FareHarbor today. What happens if I switch?
+          - generic "I use Bokun or FareHarbor today. What happens if I switch?" [ref=f24e1279]:
+            - paragraph [ref=f24e1280]: Your marketplace listings stay yours. They live in your GetYourGuide and Viator accounts, not in ours, so moving to Understory means pointing them at a new calendar instead of rebuilding them from scratch.
+        - generic [ref=f24e1281]:
+          - button [ref=f24e1282] [cursor=pointer]:
+            - paragraph [ref=f24e1283]: How fast does availability update?
+          - generic "How fast does availability update?" [ref=f24e1288]:
+            - paragraph [ref=f24e1289]: Instantly. When a spot sells, a session is added, or a booking is canceled in Understory, the change is pushed to your connected marketplaces straight away.
+        - generic [ref=f24e1290]:
+          - button [ref=f24e1291] [cursor=pointer]:
+            - paragraph [ref=f24e1292]: Do my prices sync from Understory?
+          - generic "Do my prices sync from Understory?" [ref=f24e1297]:
+            - paragraph [ref=f24e1298]: No. You set your prices in each channel yourself.
+        - generic [ref=f24e1299]:
+          - button [ref=f24e1300] [cursor=pointer]:
+            - paragraph [ref=f24e1301]: What happens when a guest books through a marketplace?
+          - generic "What happens when a guest books through a marketplace?" [ref=f24e1306]:
+            - paragraph [ref=f24e1307]: The booking appears in your normal Understory booking list, labeled with the channel it came from, and the spot is taken everywhere at once. You run the day exactly as you would for a direct booking.
+        - generic [ref=f24e1308]:
+          - button [ref=f24e1309] [cursor=pointer]:
+            - paragraph [ref=f24e1310]: Who sends the confirmation email when a guest books your experience via a marketplace?
+          - generic "Who sends the confirmation email when a guest books your experience via a marketplace?" [ref=f24e1315]:
+            - paragraph [ref=f24e1316]: The marketplace does. GetYourGuide and Viator handle all guest communication for the bookings they sell, so we don't send confirmations or reminders for those. It keeps the guest experience consistent with what they booked through.
+        - generic [ref=f24e1317]:
+          - button [ref=f24e1318] [cursor=pointer]:
+            - paragraph [ref=f24e1319]: Can I decide which experiences appear on a marketplace?
+          - generic "Can I decide which experiences appear on a marketplace?" [ref=f24e1324]:
+            - paragraph [ref=f24e1325]: Yes. You connect the experiences you want to sell there and leave the rest out. You can do the same with ticket types, so a local resident rate can stay on your own site only.
+        - generic [ref=f24e1326]:
+          - button [ref=f24e1327] [cursor=pointer]:
+            - paragraph [ref=f24e1328]: Can I use marketplace integration without using Understory for bookings?
+          - generic "Can I use marketplace integration without using Understory for bookings?" [ref=f24e1333]:
+            - paragraph [ref=f24e1334]: No. The whole point is that one calendar holds the truth, and that calendar is your Understory calendar.
+        - generic [ref=f24e1335]:
+          - button [ref=f24e1336] [cursor=pointer]:
+            - paragraph [ref=f24e1337]: Can I disconnect a marketplace later?
+          - generic "Can I disconnect a marketplace later?" [ref=f24e1342]:
+            - paragraph [ref=f24e1343]: Yes, any time, from your integration settings. Worth knowing that disconnecting clears your ticket matching and connection setup, so reconnecting later means setting it up again.
+  - contentinfo [ref=f24e1344]:
+    - generic [ref=f24e1349]:
+      - generic [ref=f24e1350]:
+        - generic [ref=f24e1351]:
+          - generic [ref=f24e1352]:
+            - generic "understory.io" [ref=f24e1353]
+            - generic [ref=f24e1365]:
+              - link "linkedin" [ref=f24e1366] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/understoryio/
+              - link "instagram" [ref=f24e1370] [cursor=pointer]:
+                - /url: https://instagram.com/understoryofficial
+          - generic [ref=f24e1374]:
+            - paragraph [ref=f24e1375]: Get tips for your experiences
+            - form "Email Form" [ref=f24e1377]:
+              - textbox "Enter your email" [ref=f24e1378]
+              - button "Count me in" [ref=f24e1379] [cursor=pointer]
+              - link "Count me in" [ref=f24e1380] [cursor=pointer]:
+                - /url: "#"
+        - generic [ref=f24e1383]:
+          - generic [ref=f24e1384]:
+            - paragraph [ref=f24e1385]: Booking system
+            - generic [ref=f24e1386]:
+              - link "Booking management" [ref=f24e1387] [cursor=pointer]:
+                - /url: /booking-management
+              - link "Take bookings" [ref=f24e1388] [cursor=pointer]:
+                - /url: /take-bookings
+              - link "Guest communication" [ref=f24e1389] [cursor=pointer]:
+                - /url: /guest-communication
+              - link "Resource management" [ref=f24e1390] [cursor=pointer]:
+                - /url: /resource-management
+              - link "Event scheduling & ops" [ref=f24e1391] [cursor=pointer]:
+                - /url: /event-scheduling-operations
+              - link "Integrations" [ref=f24e1392] [cursor=pointer]:
+                - /url: /integrations
+              - link "Reporting & insights" [ref=f24e1393] [cursor=pointer]:
+                - /url: /reporting-business-insights
+              - link "Gift cards" [ref=f24e1394] [cursor=pointer]:
+                - /url: /gift-cards
+              - link "Ticketing" [ref=f24e1395] [cursor=pointer]:
+                - /url: /ticketing
+              - link "Payments & invoices" [ref=f24e1396] [cursor=pointer]:
+                - /url: /payments
+          - generic [ref=f24e1397]:
+            - paragraph [ref=f24e1398]: Marketing
+            - generic [ref=f24e1399]:
+              - link "Overview" [ref=f24e1400] [cursor=pointer]:
+                - /url: /overview
+              - link "Google Ads" [ref=f24e1401] [cursor=pointer]:
+                - /url: /google-ads
+              - link "Meta Ads" [ref=f24e1402] [cursor=pointer]:
+                - /url: /meta-ads
+              - link "Websites" [ref=f24e1403] [cursor=pointer]:
+                - /url: /websites
+              - link "Reviews" [ref=f24e1404] [cursor=pointer]:
+                - /url: /reviews
+              - link "Marketplaces" [ref=f24e1405] [cursor=pointer]:
+                - /url: /marketplaces
+          - generic [ref=f24e1406]:
+            - paragraph [ref=f24e1407]: Company
+            - link "Careers" [ref=f24e1409] [cursor=pointer]:
+              - /url: https://people.understory.io/
+            - paragraph [ref=f24e1410]: Resources
+            - generic [ref=f24e1411]:
+              - link "About us" [ref=f24e1412] [cursor=pointer]:
+                - /url: /about-new
+              - link "Developer platform" [ref=f24e1413] [cursor=pointer]:
+                - /url: https://developer.understory.io/
+              - link "Help center" [ref=f24e1414] [cursor=pointer]:
+                - /url: https://help.understory.io/en/
+              - link "Watch demo" [ref=f24e1415] [cursor=pointer]:
+                - /url: /watch-understory-in-action
+              - link "Support" [ref=f24e1416] [cursor=pointer]:
+                - /url: /support
+              - link "Book a demo" [ref=f24e1417] [cursor=pointer]:
+                - /url: /book-a-demo
+              - link "Webinar" [ref=f24e1418] [cursor=pointer]:
+                - /url: /webinar/26-november-from-popular-to-sold-out-how-to-get-even-more-bookings-for-your-experiences-copy
+              - link "Knowledge" [ref=f24e1419] [cursor=pointer]:
+                - /url: /blog
+      - generic [ref=f24e1420]:
+        - paragraph [ref=f24e1421]: © Understory 2026
+        - generic [ref=f24e1422]:
+          - link "Cookie preferences" [ref=f24e1423] [cursor=pointer]:
+            - /url: javascript:CookieConsent.renew();
+          - link "Privacy policy" [ref=f24e1424] [cursor=pointer]:
+            - /url: /privacy-policy
+          - link "Security" [ref=f24e1425] [cursor=pointer]:
+            - /url: https://understory.io/.well-known/security-policy.md
+          - button "Change language" [ref=f24e1428] [cursor=pointer]

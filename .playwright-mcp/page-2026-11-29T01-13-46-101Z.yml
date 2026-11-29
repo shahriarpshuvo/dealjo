@@ -1,0 +1,192 @@
+- generic [ref=f36e5]:
+  - navigation [ref=f36e6]:
+    - generic [ref=f36e7]:
+      - generic [ref=f36e8]:
+        - link "Unsplash Home" [ref=f36e9] [cursor=pointer]:
+          - /url: /
+          - img "Unsplash Home" [ref=f36e10]
+        - link "Photos" [ref=f36e12] [cursor=pointer]:
+          - /url: /
+        - link "Illustrations" [ref=f36e15] [cursor=pointer]:
+          - /url: /illustrations
+      - generic [ref=f36e18]:
+        - button "Explore" [ref=f36e19] [cursor=pointer]
+        - button "Collections" [ref=f36e22] [cursor=pointer]
+        - button "Download History" [ref=f36e25] [cursor=pointer]
+      - button "Bookmarks" [ref=f36e29] [cursor=pointer]
+    - generic [ref=f36e32]:
+      - link "Log in / Sign up" [ref=f36e33] [cursor=pointer]:
+        - /url: /login?referrer=%2Fs%2Fphotos%2Fbakery-counter-customer%3Forientation%3Dlandscape%26license%3Dfree
+      - button "Language" [ref=f36e36] [cursor=pointer]
+      - button "Menu" [ref=f36e39] [cursor=pointer]
+  - generic [ref=f36e42]:
+    - generic [ref=f36e43]:
+      - navigation [ref=f36e44]:
+        - search "Find visuals sitewide" [ref=f36e46]:
+          - button "Search Unsplash" [ref=f36e47] [cursor=pointer]
+          - combobox [ref=f36e50]:
+            - searchbox "Search Unsplash" [ref=f36e51]: bakery counter customer
+            - listbox
+          - button "Clear" [ref=f36e52] [cursor=pointer]
+          - button "Visual Search" [ref=f36e57] [cursor=pointer]
+        - generic [ref=f36e60]:
+          - link "Get Unsplash+" [ref=f36e61] [cursor=pointer]:
+            - /url: /plus
+          - link "Log in" [ref=f36e62] [cursor=pointer]:
+            - /url: /login?referrer=%2Fs%2Fphotos%2Fbakery-counter-customer%3Forientation%3Dlandscape%26license%3Dfree
+        - button "Submit an image" [ref=f36e64] [cursor=pointer]
+      - generic [ref=f36e65]:
+        - generic [ref=f36e71]:
+          - list [ref=f36e72]:
+            - listitem [ref=f36e73]:
+              - link "Photos 2.4k":
+                - /url: /s/photos/bakery-counter-customer?orientation=landscape&license=free
+                - text: Photos
+                - generic: 2.4k
+            - listitem [ref=f36e74]:
+              - link "Illustrations 3" [ref=f36e75] [cursor=pointer]:
+                - /url: /s/illustrations/bakery-counter-customer?orientation=landscape&license=free
+                - text: Illustrations
+                - generic [ref=f36e78]: "3"
+            - listitem [ref=f36e79]:
+              - button "More" [ref=f36e80] [cursor=pointer]
+          - button "Filters" [ref=f36e82] [cursor=pointer]
+        - generic [ref=f36e86]:
+          - heading "Bakery counter customer" [level=1] [ref=f36e88]
+          - generic [ref=f36e90]:
+            - button "scroll list to the right" [ref=f36e92] [cursor=pointer]
+            - generic [ref=f36e96]:
+              - link "bakery" [ref=f36e98] [cursor=pointer]:
+                - /url: /s/photos/bakery?orientation=landscape&license=free
+              - link "bread" [ref=f36e100] [cursor=pointer]:
+                - /url: /s/photos/bread?orientation=landscape&license=free
+              - link "food" [ref=f36e102] [cursor=pointer]:
+                - /url: /s/photos/food?orientation=landscape&license=free
+              - link "baker" [ref=f36e104] [cursor=pointer]:
+                - /url: /s/photos/baker?orientation=landscape&license=free
+              - link "food service" [ref=f36e106] [cursor=pointer]:
+                - /url: /s/photos/food-service?orientation=landscape&license=free
+              - link "pastry" [ref=f36e108] [cursor=pointer]:
+                - /url: /s/photos/pastry?orientation=landscape&license=free
+              - link "display" [ref=f36e110] [cursor=pointer]:
+                - /url: /s/photos/display?orientation=landscape&license=free
+              - link "food industry" [ref=f36e112] [cursor=pointer]:
+                - /url: /s/photos/food-industry?orientation=landscape&license=free
+              - link "person" [ref=f36e114] [cursor=pointer]:
+                - /url: /s/photos/person?orientation=landscape&license=free
+              - link "uniform" [ref=f36e116] [cursor=pointer]:
+                - /url: /s/photos/uniform?orientation=landscape&license=free
+              - link "employee" [ref=f36e118] [cursor=pointer]:
+                - /url: /s/photos/employee?orientation=landscape&license=free
+              - link "food preparation" [ref=f36e120] [cursor=pointer]:
+                - /url: /s/photos/food-preparation?orientation=landscape&license=free
+        - generic [ref=f36e122]:
+          - generic [ref=f36e126]:
+            - generic [ref=f36e127]:
+              - figure [ref=f36e128]:
+                - link [ref=f36e131]:
+                  - /url: /photos/man-in-white-dress-shirt-standing-in-front-of-brown-wooden-shelf-RndRFJ1v1kk
+                  - img "man in white dress shirt standing in front of brown wooden shelf" [ref=f36e132]
+              - generic [ref=f36e133]:
+                - heading "Sponsored images" [level=4] [ref=f36e134]
+                - generic [ref=f36e143]: ––– – –– –– – –– –––– ––– ––––
+              - figure [ref=f36e144]:
+                - link [ref=f36e147]:
+                  - /url: /photos/woman-on-counter-near-breads-b5kN9ClBRNU
+                  - img "woman on counter near breads" [ref=f36e148]
+              - figure [ref=f36e149]:
+                - link [ref=f36e152]:
+                  - /url: /photos/assorted-pastry-products-RJt6i-dpX_s
+                  - img "assorted pastry products" [ref=f36e153]
+              - figure [ref=f36e154]:
+                - link [ref=f36e157]:
+                  - /url: /photos/assortment-of-fresh-baked-goods-displayed-in-a-bakery-lGrRmiZYQsg
+                  - img "Assortment of fresh baked goods displayed in a bakery" [ref=f36e158]
+              - figure [ref=f36e159]:
+                - link [ref=f36e162]:
+                  - /url: /photos/man-wearing-black-jacket-standing-near-glass-window-sz6BMy4r4hc
+                  - img "man wearing black jacket standing near glass window" [ref=f36e163]
+              - figure [ref=f36e164]:
+                - link [ref=f36e167]:
+                  - /url: /photos/a-cashier-serves-a-customer-at-a-shop-counter-2AfUl89-34w
+                  - img "A cashier serves a customer at a shop counter" [ref=f36e168]
+            - generic [ref=f36e169]:
+              - figure [ref=f36e170]:
+                - link [ref=f36e173]:
+                  - /url: /photos/a-bakery-filled-with-lots-of-baked-goods-IYjXGUpJH74
+                  - img "a bakery filled with lots of baked goods" [ref=f36e174]
+              - figure [ref=f36e175]:
+                - link [ref=f36e178]:
+                  - /url: /photos/a-woman-showing-a-tablet-to-another-woman-ddA5Xh7yWrQ
+                  - img "a woman showing a tablet to another woman" [ref=f36e179]
+              - figure [ref=f36e180]:
+                - link [ref=f36e183]:
+                  - /url: /photos/baker-inside-glass-covered-store-qPQqZ0y-rJ0
+                  - img "baker inside glass covered store" [ref=f36e184]
+              - figure [ref=f36e185]:
+                - link [ref=f36e188]:
+                  - /url: /photos/a-woman-working-in-a-bakery-behind-a-counter-EEFX7mXtKAA
+                  - img "a woman working in a bakery behind a counter" [ref=f36e189]
+              - figure [ref=f36e190]:
+                - link [ref=f36e193]:
+                  - /url: /photos/brown-bread-on-clear-glass-display-counter-i3JnEVAcDLA
+                  - img "brown bread on clear glass display counter" [ref=f36e194]
+              - figure [ref=f36e195]:
+                - link [ref=f36e198]:
+                  - /url: /photos/a-man-pays-a-smiling-woman-at-a-cafe-counter-2cGIkBSspFM
+                  - img "A man pays a smiling woman at a cafe counter" [ref=f36e199]
+              - figure [ref=f36e200]:
+                - link [ref=f36e203]:
+                  - /url: /photos/a-person-holding-a-credit-card-in-front-of-a-computer-FbespiO-VQ8
+                  - img "A person holding a credit card in front of a computer" [ref=f36e204]
+              - figure [ref=f36e205]:
+                - link [ref=f36e208]:
+                  - /url: /photos/baristas-preparing-drinks-behind-a-modern-coffee-counter-CO7bBJlVgg8
+                  - img "Baristas preparing drinks behind a modern coffee counter" [ref=f36e209]
+            - generic [ref=f36e210]:
+              - contentinfo [ref=f36e216]:
+                - generic [ref=f36e217]: –– ––– ––– –– ––– – ––– ––– –––– – – –– ––– – – ––– –– –– –––– ––
+                - generic [ref=f36e223] [cursor=pointer]
+              - figure [ref=f36e225]:
+                - generic [ref=f36e227]:
+                  - link [ref=f36e228]:
+                    - /url: /photos/woman-slicing-cake-S1Z_Cudra0k
+                    - img "woman slicing cake" [ref=f36e229]
+                  - generic [ref=f36e231]:
+                    - link [ref=f36e232] [cursor=pointer]:
+                      - /url: /@heftiba
+                    - generic [ref=f36e235]:
+                      - link "Toa Heftiba" [ref=f36e236] [cursor=pointer]:
+                        - /url: /@heftiba
+                      - link "Available for hire" [ref=f36e238] [cursor=pointer]:
+                        - /url: /@heftiba
+              - figure [ref=f36e242]:
+                - link [ref=f36e245]:
+                  - /url: /photos/a-display-case-filled-with-lots-of-different-types-of-pastries-I7n1Ly6p4Ec
+                  - img "a display case filled with lots of different types of pastries" [ref=f36e246]
+              - figure [ref=f36e247]:
+                - link [ref=f36e250]:
+                  - /url: /photos/reflection-of-smiling-woman-on-food-display-shelf-pMsvOrnIF3Y
+                  - img "reflection of smiling woman on food display shelf" [ref=f36e251]
+              - figure [ref=f36e252]:
+                - link [ref=f36e255]:
+                  - /url: /photos/assorted-breads-on-brown-wooden-shelf-6y-A4H75Z9g
+                  - img "assorted breads on brown wooden shelf" [ref=f36e256]
+              - figure [ref=f36e257]:
+                - link [ref=f36e260]:
+                  - /url: /photos/a-bell-and-sign-on-a-display-case-IYKj62jtqMo
+                  - img "A bell and sign on a display case" [ref=f36e261]
+              - figure [ref=f36e262]:
+                - link [ref=f36e265]:
+                  - /url: /photos/barista-preparing-coffee-behind-a-counter-with-pastries-AI0DNyeYRsc
+                  - img "Barista preparing coffee behind a counter with pastries" [ref=f36e266]
+          - heading "Browse premium images on iStock | Claim your discount now" [level=2] [ref=f36e270]:
+            - text: Browse premium images on iStock
+            - generic [ref=f36e271]: "| Claim your discount now"
+          - button "Load more" [ref=f36e285] [cursor=pointer]
+          - generic [ref=f36e286]:
+            - link [ref=f36e287] [cursor=pointer]:
+              - /url: /
+            - paragraph [ref=f36e290]: Make something awesome
+    - generic:
+      - region "Notifications"
