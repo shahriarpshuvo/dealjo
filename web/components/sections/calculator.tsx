@@ -7,6 +7,7 @@ import { AnimatedNumber } from "@/components/sections/calculator/animated-number
 import { LossChart } from "@/components/sections/calculator/loss-chart";
 import { StatTile } from "@/components/sections/calculator/stat-tile";
 import { CalculatorSlider } from "@/components/sections/calculator-slider";
+import { Reveal } from "@/components/sections/lower/reveal";
 import { Card, CardPanel } from "@/components/ui/card";
 import { Separator } from "@/components/ui/separator";
 
@@ -40,21 +41,21 @@ export function LostRegularCalculator() {
   const winBack = lost * WIN_BACK;
 
   return (
-    <section className="py-16 lg:py-24" id="calculator">
+    <section className="scroll-mt-14 py-20 md:py-28 lg:py-32" id="calculator">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-2xl text-center">
+        <Reveal className="mx-auto max-w-2xl text-center">
           <h2 className="text-balance text-3xl font-bold tracking-tight sm:text-4xl">What does a lost regular cost?</h2>
-          <p className="mt-4 text-pretty text-muted-foreground leading-relaxed">
-            Regulars rarely say goodbye, they just stop coming. Set your numbers to see what that quiet drift costs in a year.
+          <p className="mt-4 text-pretty text-base text-muted-foreground sm:text-lg">
+            Set your numbers and see what quiet drift costs in a year.
           </p>
-        </div>
+        </Reveal>
 
-        <div className="mt-10 grid gap-6 lg:mt-14 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-8">
+        <Reveal className="mt-12 grid gap-6 lg:mt-20 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-8" delay={0.08}>
           <Card className="min-w-0">
             <CardPanel className="grid gap-6">
               <div className="grid gap-1">
                 <p className="font-bold">Your numbers</p>
-                <p className="text-sm text-muted-foreground">Drag the sliders, everything updates as you go.</p>
+                <p className="text-sm text-muted-foreground">Drag the sliders to match your shop.</p>
               </div>
               <MoneyInput
                 currencies={CURRENCIES}
@@ -90,11 +91,11 @@ export function LostRegularCalculator() {
                   <AnimatedNumber format={formatDollars} value={lost} />
                 </p>
                 <p className="text-sm text-muted-foreground">
-                  DealJo could win back about{" "}
+                  Bring back 1 in 3 drifting regulars and you keep{" "}
                   <span className="font-bold text-foreground tabular-nums">
                     <AnimatedNumber format={formatDollars} value={winBack} />
-                  </span>{" "}
-                  of it by bringing back 1 in 3 drifting regulars.
+                  </span>
+                  .
                 </p>
               </div>
 
@@ -107,7 +108,7 @@ export function LostRegularCalculator() {
                 <StatTile label="Visits lost">
                   <AnimatedNumber format={formatWhole} value={visitsLost} />
                 </StatTile>
-                <StatTile label="DealJo could win back">
+                <StatTile label="Kept if 1 in 3 return">
                   <AnimatedNumber format={formatDollars} value={winBack} />
                 </StatTile>
               </div>
@@ -122,12 +123,10 @@ export function LostRegularCalculator() {
                 />
               </div>
 
-              <p className="text-xs leading-relaxed text-muted-foreground">
-                A rough estimate. It assumes the share you chose slips away within the year and never returns.
-              </p>
+              <p className="text-xs text-muted-foreground">An estimate from the numbers you set.</p>
             </CardPanel>
           </Card>
-        </div>
+        </Reveal>
       </div>
     </section>
   );

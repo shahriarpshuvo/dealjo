@@ -3,6 +3,8 @@
 import {
   BookMarked,
   BookOpen,
+  Activity,
+  Bike,
   Brain,
   Building2,
   Calculator,
@@ -13,19 +15,26 @@ import {
   Coffee,
   Croissant,
   Crown,
+  CupSoda,
+  Droplets,
+  Dumbbell,
   Footprints,
   Flower2,
   Gift,
+  IceCreamCone,
   ListOrdered,
   Lock,
   Mail,
   Menu,
+  MessageSquare,
+  PenLine,
   Plug,
   PawPrint,
   Puzzle,
   Repeat,
   Scale,
   Scissors,
+  Shirt,
   ShoppingBasket,
   Smartphone,
   Sparkles,
@@ -33,7 +42,9 @@ import {
   Store,
   Tag,
   UserPlus,
+  Utensils,
   Users2,
+  Wallet,
   type LucideIcon,
 } from "lucide-react";
 import Image from "next/image";
@@ -65,6 +76,7 @@ import { cn } from "@/lib/utils";
 interface MenuLink {
   icon: LucideIcon;
   label: string;
+  text?: string;
   href: string;
 }
 
@@ -103,43 +115,44 @@ const menuItems: MenuItem[] = [
     columns: 4,
     groups: [
       {
-        label: "Bring customers back",
+        label: "AI engine",
         links: [
-          { icon: Repeat, label: "Rhythm nudges", href: "#" },
-          { icon: UserPlus, label: "Second-visit converter", href: "#" },
-          { icon: Footprints, label: "Win-back ladder", href: "#" },
-          { icon: Gift, label: "Loyalty rewards", href: "#" },
+          { icon: Brain, label: "AI demand generation", text: "Finds hidden revenue", href: "/#ai" },
+          { icon: Activity, label: "Drift prediction", text: "Spots who is slipping", href: "/#ai" },
+          { icon: PenLine, label: "AI message writer", text: "Writes in your voice", href: "/#ai" },
+          { icon: ChartColumn, label: "Revenue proof", text: "Matched to your till", href: "/#explainer" },
         ],
       },
       {
-        label: "Fill demand",
+        label: "Campaigns",
         links: [
-          { icon: Clock3, label: "Slow-hour filler", href: "#" },
-          { icon: Tag, label: "Smart offers", href: "#" },
-          { icon: Sparkles, label: "Moment triggers", href: "#" },
-          { icon: ShoppingBasket, label: "Basket growth", href: "#" },
+          { icon: MessageSquare, label: "SMS campaigns", text: "Texts at the right time", href: "/#owner-brief" },
+          { icon: Mail, label: "Email campaigns", text: "Personal, never a blast", href: "/#owner-brief" },
+          { icon: Wallet, label: "Wallet passes", text: "Offers on their phone", href: "/#experience" },
+          { icon: Sparkles, label: "Moment triggers", text: "Birthdays, rainy days", href: "/#automations" },
         ],
       },
       {
-        label: "Word of mouth",
+        label: "Win back",
         links: [
-          { icon: Star, label: "Review routing", href: "#" },
-          { icon: Users2, label: "Referrals", href: "#" },
-          { icon: Crown, label: "VIP recognition", href: "#" },
+          { icon: Repeat, label: "Rhythm nudges", text: "Timed to each regular", href: "/#automations" },
+          { icon: UserPlus, label: "Second visits", text: "Turn one visit into two", href: "/#automations" },
+          { icon: Footprints, label: "Win-back ladder", text: "Reach quiet regulars", href: "/#automations" },
+          { icon: Clock3, label: "Slow-hour filler", text: "Fill quiet afternoons", href: "/#automations" },
         ],
       },
       {
-        label: "Platform",
+        label: "Membership",
         links: [
-          { icon: Smartphone, label: "Branded customer page", href: "#" },
-          { icon: Brain, label: "AI personalization", href: "#" },
-          { icon: ChartColumn, label: "Revenue brought back", href: "#" },
-          { icon: Plug, label: "Integrations and POS", href: "#" },
+          { icon: Gift, label: "Rewards", text: "Stamps, perks and tiers", href: "/#experience" },
+          { icon: Smartphone, label: "Customer page", text: "Your shop, no app", href: "/#experience" },
+          { icon: Star, label: "Reviews", text: "Ask happy regulars", href: "/#automations" },
+          { icon: Plug, label: "Till connections", text: "Square, Clover, more", href: "/#pos" },
         ],
       },
     ],
     promo: {
-      title: "See it on your own numbers",
+      title: "See your own numbers",
       text: "Connect your till and see who is about to drift away.",
       button: "Start free",
       href: "/app",
@@ -149,31 +162,93 @@ const menuItems: MenuItem[] = [
   {
     id: "industries",
     label: "Industries",
-    columns: 2,
+    columns: 4,
     groups: [
       {
         label: "Food and drink",
         links: [
-          { icon: Coffee, label: "Cafes", href: "#" },
-          { icon: Croissant, label: "Bakeries", href: "#" },
+          { icon: Coffee, label: "Cafes", href: "/#who-its-for" },
+          { icon: Croissant, label: "Bakeries", href: "/#who-its-for" },
+          { icon: Utensils, label: "Restaurants", href: "/#who-its-for" },
+          { icon: IceCreamCone, label: "Dessert shops", href: "/#who-its-for" },
+          { icon: CupSoda, label: "Bubble tea", href: "/#who-its-for" },
         ],
       },
       {
-        label: "Services and retail",
+        label: "Beauty and wellness",
         links: [
-          { icon: Scissors, label: "Salons and barbers", href: "#" },
-          { icon: Store, label: "Boutiques and gift shops", href: "#" },
-          { icon: Flower2, label: "Florists", href: "#" },
-          { icon: PawPrint, label: "Pet stores", href: "#" },
-          { icon: Camera, label: "Studios", href: "#" },
+          { icon: Scissors, label: "Salons", href: "/#who-its-for" },
+          { icon: Crown, label: "Barbers", href: "/#who-its-for" },
+          { icon: Sparkles, label: "Spas and nails", href: "/#who-its-for" },
+          { icon: Dumbbell, label: "Fitness studios", href: "/#who-its-for" },
+          { icon: Droplets, label: "Lash studios", href: "/#who-its-for" },
+        ],
+      },
+      {
+        label: "Retail",
+        links: [
+          { icon: Store, label: "Boutiques", href: "/#who-its-for" },
+          { icon: Flower2, label: "Florists", href: "/#who-its-for" },
+          { icon: BookOpen, label: "Bookstores", href: "/#who-its-for" },
+          { icon: ShoppingBasket, label: "Grocers", href: "/#who-its-for" },
+          { icon: Bike, label: "Bike shops", href: "/#who-its-for" },
+        ],
+      },
+      {
+        label: "Local services",
+        links: [
+          { icon: PawPrint, label: "Pet groomers", href: "/#who-its-for" },
+          { icon: Shirt, label: "Dry cleaners", href: "/#who-its-for" },
+          { icon: Camera, label: "Photo studios", href: "/#who-its-for" },
+          { icon: PenLine, label: "Tattoo studios", href: "/#who-its-for" },
+          { icon: Droplets, label: "Car washes", href: "/#who-its-for" },
         ],
       },
     ],
     promo: {
       title: "Not on the list?",
-      text: "DealJo works for any local shop that grows on returning customers.",
+      text: "DealJo works for any local shop that grows on its regulars.",
       button: "Talk to us",
-      href: "#",
+      href: "/#questions",
+    },
+  },
+  {
+    id: "compare",
+    label: "Compare",
+    columns: 3,
+    groups: [
+      {
+        label: "Loyalty and rewards",
+        links: [
+          { icon: Scale, label: "vs Square Loyalty", text: "Points add-on for Square", href: "/#comparison" },
+          { icon: Scale, label: "vs TapMango", text: "Loyalty and ordering", href: "/#comparison" },
+          { icon: Scale, label: "vs Kangaroo Rewards", text: "Rewards and gift cards", href: "/#comparison" },
+          { icon: Scale, label: "vs Owner.com", text: "Restaurant websites", href: "/#comparison" },
+        ],
+      },
+      {
+        label: "Stamps and reviews",
+        links: [
+          { icon: Scale, label: "vs Stamp Me", text: "Digital stamp cards", href: "/#comparison" },
+          { icon: Scale, label: "vs Smile.io", text: "Online store rewards", href: "/#comparison" },
+          { icon: Scale, label: "vs Podium", text: "Reviews and messaging", href: "/#comparison" },
+          { icon: Scale, label: "vs Birdeye", text: "Reviews and reputation", href: "/#comparison" },
+        ],
+      },
+      {
+        label: "The old way",
+        links: [
+          { icon: Tag, label: "Paper punch cards", text: "Nobody gets reminded", href: "/#comparison" },
+          { icon: Mail, label: "Email blasts", text: "Same message for all", href: "/#comparison" },
+          { icon: Clock3, label: "Doing nothing", text: "What drift really costs", href: "/#calculator" },
+        ],
+      },
+    ],
+    promo: {
+      title: "Beyond loyalty cards",
+      text: "Loyalty tools wait for a return. DealJo goes and gets it.",
+      button: "See the difference",
+      href: "/#comparison",
     },
   },
   {
@@ -184,28 +259,31 @@ const menuItems: MenuItem[] = [
       {
         label: "Learn",
         links: [
-          { icon: BookOpen, label: "Blog", href: "#" },
-          { icon: ListOrdered, label: "How it works", href: "#" },
-          { icon: BookMarked, label: "Guides", href: "#" },
+          { icon: ListOrdered, label: "How it works", text: "From till to return visit", href: "/#how-it-works" },
+          { icon: BookOpen, label: "Watch the demo", text: "See DealJo in action", href: "/#explainer" },
+          { icon: BookMarked, label: "Owner questions", text: "Short, straight answers", href: "/#questions" },
         ],
       },
       {
         label: "Tools",
         links: [
-          { icon: Plug, label: "Integrations", href: "#" },
-          { icon: Calculator, label: "Lost regulars calculator", href: "#" },
+          { icon: Calculator, label: "Loss calculator", text: "See what drift costs", href: "/#calculator" },
+          { icon: Plug, label: "Till connections", text: "Check your till", href: "/#pos" },
         ],
       },
       {
-        label: "Compare",
-        links: [{ icon: Scale, label: "DealJo vs loyalty tools", href: "#" }],
+        label: "Plans",
+        links: [
+          { icon: Tag, label: "Pricing", text: "Free, Grow, Pro, Custom", href: "/pricing" },
+          { icon: Building2, label: "Multi-location", text: "Four or more shops", href: "/pricing" },
+        ],
       },
     ],
     promo: {
-      title: "What a lost regular costs",
-      text: "A short guide to the revenue that leaves quietly, and how to bring it back.",
-      button: "Read the guide",
-      href: "#",
+      title: "Cost of a lost regular",
+      text: "Set your own numbers and see the revenue that leaves quietly.",
+      button: "Open the calculator",
+      href: "/#calculator",
     },
   },
   {
@@ -216,38 +294,41 @@ const menuItems: MenuItem[] = [
       {
         label: "Company",
         links: [
-          { icon: Building2, label: "About", href: "#" },
-          { icon: Mail, label: "Contact", href: "#" },
-          { icon: Lock, label: "Privacy", href: "#" },
+          { icon: Building2, label: "About DealJo", text: "Built in Canada", href: "/#canada" },
+          { icon: Mail, label: "Contact", text: "Talk to a real person", href: "/#questions" },
+          { icon: Lock, label: "Privacy", text: "Your data stays yours", href: "/#canada" },
         ],
       },
     ],
     promo: {
-      title: "Become a design partner",
-      text: "We are working with a small group of Calgary shops before launch.",
-      button: "Apply",
-      href: "#",
+      title: "See DealJo live",
+      text: "A short walkthrough with your own till and your customers.",
+      button: "Book a demo",
+      href: "/#cta",
     },
   },
 ];
 
 const panelWidthClasses: Record<number, string> = {
-  1: "w-[500px]",
-  2: "w-[760px]",
-  3: "w-[940px]",
-  4: "w-[1200px]",
+  1: "w-[578px]",
+  2: "w-[808px]",
+  3: "w-[1058px]",
+  4: "w-[1298px]",
 };
 
 function MenuLinkRow({ link }: { link: MenuLink }) {
   return (
     <a
       href={link.href}
-      className="flex items-center gap-3 rounded-lg px-2 py-2 text-sm text-foreground outline-none transition-colors hover:bg-accent focus-visible:ring-2 focus-visible:ring-ring/60"
+      className="group/link flex items-center gap-3 rounded-lg px-2 py-2 text-sm text-foreground outline-none transition-colors hover:bg-accent focus-visible:ring-2 focus-visible:ring-ring/60"
     >
-      <span className="flex size-8 shrink-0 items-center justify-center rounded-md bg-foreground/5 text-muted-foreground">
+      <span className="flex size-9 shrink-0 items-center justify-center rounded-lg bg-foreground/5 text-muted-foreground transition-colors group-hover/link:bg-green group-hover/link:text-[#121212]">
         <link.icon className="size-4" />
       </span>
-      {link.label}
+      <span className="flex min-w-0 flex-col">
+        <span className="truncate leading-tight">{link.label}</span>
+        {link.text && <span className="mt-0.5 truncate text-xs leading-snug text-muted-foreground">{link.text}</span>}
+      </span>
     </a>
   );
 }
@@ -262,7 +343,7 @@ function GroupLabel({ children }: { children: ReactNode }) {
 
 function Group({ group }: { group: MenuGroup }) {
   return (
-    <div className="flex min-w-40 flex-col gap-1">
+    <div className="flex w-56 flex-col gap-1">
       <GroupLabel>{group.label}</GroupLabel>
       {group.links.map((link) => (
         <MenuLinkRow key={link.label} link={link} />
@@ -274,8 +355,9 @@ function Group({ group }: { group: MenuGroup }) {
 const promoImages: Record<string, { src: string; alt: string }> = {
   "Start free": { src: "/photos/cafe1.jpg", alt: "A barista smiling behind the espresso machine" },
   "Talk to us": { src: "/photos/salon3.jpg", alt: "A stylist drying a client's hair" },
-  "Read the guide": { src: "/photos/cafe4.jpg", alt: "A customer paying at a cafe counter" },
-  Apply: { src: "/photos/flor2.jpg", alt: "A florist arranging a bouquet" },
+  "Open the calculator": { src: "/photos/cafe4.jpg", alt: "A customer paying at a cafe counter" },
+  "Book a demo": { src: "/photos/flor2.jpg", alt: "A florist arranging a bouquet" },
+  "See the difference": { src: "/photos/salon1.jpg", alt: "A stylist with a client in a salon" },
 };
 
 function PromoCard({ promo, className }: { promo: Promo; className?: string }) {
@@ -283,7 +365,7 @@ function PromoCard({ promo, className }: { promo: Promo; className?: string }) {
   return (
     <div
       className={cn(
-        "flex w-64 shrink-0 flex-col self-stretch overflow-hidden rounded-xl bg-muted",
+        "ml-auto flex w-64 shrink-0 flex-col self-stretch overflow-hidden rounded-xl bg-muted",
         className,
       )}
     >
@@ -291,11 +373,11 @@ function PromoCard({ promo, className }: { promo: Promo; className?: string }) {
         <Image alt={image.alt} className="object-cover" fill sizes="256px" src={image.src} />
       </div>
       <div className="flex flex-col gap-2 p-4">
-        <p className="flex items-center gap-2 text-sm font-bold">
+        <p className="flex items-center gap-2 truncate text-sm font-bold">
           <span className="size-2 shrink-0 rounded-full bg-green" />
           {promo.title}
         </p>
-        <p className="text-sm leading-snug text-muted-foreground">{promo.text}</p>
+        <p className="line-clamp-2 min-h-[2lh] text-sm leading-snug text-muted-foreground">{promo.text}</p>
         <div className="pt-2">
           <Button
             size="sm"
@@ -392,7 +474,7 @@ export function SiteNav() {
                   anchor={barRef}
                   sideOffset={10}
                   className={cn(
-                    "max-w-[calc(100vw-2rem)] rounded-2xl border border-white/60 bg-popover/90 shadow-xl/10 backdrop-blur-2xl backdrop-saturate-150 before:rounded-[calc(var(--radius-2xl)-1px)] dark:border-white/10",
+                    "max-w-[calc(100vw-2rem)] rounded-2xl border border-border bg-popover/95 shadow-xl/10 backdrop-blur-2xl backdrop-saturate-150 before:rounded-[calc(var(--radius-2xl)-1px)]",
                     panelWidthClasses[item.columns],
                     "@container",
                   )}
@@ -404,15 +486,15 @@ export function SiteNav() {
                   </PopoverTitle>
                   <div
                     className={cn(
-                      "flex gap-6 p-4 pr-3",
-                      item.columns === 4 && "@max-[1183px]:flex-col",
+                      "flex gap-6 p-5",
+                      item.columns === 4 && "@max-[1258px]:flex-col",
                     )}
                   >
                     <div
                       className={cn(
                         "grid grid-flow-col auto-cols-max gap-x-4 gap-y-5",
                         item.columns === 4 &&
-                          "@max-[1183px]:grid-flow-row @max-[1183px]:grid-cols-2",
+                          "@max-[1258px]:grid-flow-row @max-[1258px]:grid-cols-2",
                       )}
                     >
                       {item.groups.map((group) => (
@@ -420,7 +502,7 @@ export function SiteNav() {
                       ))}
                     </div>
                     <PromoCard
-                      className={item.columns === 4 ? "@max-[1183px]:w-full" : undefined}
+                      className={item.columns === 4 ? "@max-[1258px]:w-full" : undefined}
                       promo={item.promo}
                     />
                   </div>

@@ -12,7 +12,7 @@ import cafe5 from "@/public/photos/cafe5.jpg";
 
 const shellWidth = 1000;
 
-const checks = ["No app for customers to install", "Works with your point of sale", "No contracts"];
+const checks = ["AI Demand Generation", "Repeat Customers", "Proven Revenue"];
 
 const projects: ShellProject[] = [];
 
@@ -56,7 +56,7 @@ export function DashboardOnPhoto() {
   }, []);
 
   return (
-    <section className="mx-auto w-full max-w-6xl px-6 pb-16 sm:pt-10 lg:px-8 lg:pb-24" id="dashboard">
+    <section className="mx-auto w-full max-w-6xl px-6 pb-20 sm:pt-10 md:pb-28 lg:px-8 lg:pb-32" id="dashboard">
       <h2 className="sr-only">What the owner sees</h2>
       <p className="sr-only">
         {stats.map((stat) => `${stat.title}: ${stat.value}, ${stat.detail.toLowerCase()}`).join(". ")}. {drifting.length} regulars are

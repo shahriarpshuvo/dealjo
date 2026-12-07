@@ -1,0 +1,66 @@
+"use client";
+
+import type { ComponentType } from "react";
+import {
+  CompetitorSlide,
+  InnovationSlide,
+  MarketSlide,
+  ProblemSlide,
+  ProductSlide,
+  SolutionSlide,
+  TitleSlide,
+  ValueSlide,
+  WhyNowSlide,
+} from "./slides-a";
+import {
+  BenefitSlide,
+  BreakEvenSlide,
+  BudgetSlide,
+  CanvasSlide,
+  ClosingSlide,
+  FundingSlide,
+  GtmSlide,
+  PlanSlide,
+  PricingSlide,
+  SwotSlide,
+  TeamSlide,
+  UnitSlide,
+} from "./slides-b";
+import {
+  ChapterBusinessSlide,
+  ChapterPlanSlide,
+  ChapterProblemSlide,
+  ChapterProductSlide,
+  ChapterProofSlide,
+  SystemSlide,
+} from "./slides-c";
+
+export const slides: ComponentType[] = [
+  TitleSlide,
+  ChapterProblemSlide,
+  WhyNowSlide,
+  ProblemSlide,
+  ChapterProductSlide,
+  SolutionSlide,
+  SystemSlide,
+  InnovationSlide,
+  ProductSlide,
+  ChapterProofSlide,
+  ValueSlide,
+  MarketSlide,
+  CompetitorSlide,
+  ChapterBusinessSlide,
+  SwotSlide,
+  CanvasSlide,
+  PricingSlide,
+  UnitSlide,
+  BreakEvenSlide,
+  ChapterPlanSlide,
+  GtmSlide,
+  PlanSlide,
+  BudgetSlide,
+  FundingSlide,
+  BenefitSlide,
+  TeamSlide,
+  ClosingSlide,
+];

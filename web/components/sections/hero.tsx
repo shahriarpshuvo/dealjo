@@ -26,7 +26,7 @@ export function Hero() {
         </h1>
         <div className="flex min-w-0 flex-col items-start gap-6 lg:w-[27rem] lg:shrink-0">
           <p className="max-w-[27rem] text-balance text-[17px] leading-relaxed text-muted-foreground">
-            DealJo is the Repeat Demand Engine for local shops. It learns each customer's rhythm
+            DealJo is the AI Repeat Demand Engine for local shops. It learns each customer's rhythm
             from your till and brings them back when they drift.
           </p>
           <div className="flex flex-wrap gap-3">

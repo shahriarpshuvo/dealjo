@@ -1,24 +1,29 @@
+import Image from "next/image";
+import { Reveal } from "@/components/sections/lower/reveal";
 import { Button } from "@/components/ui/button";
-import { Card } from "@/components/ui/card";
 
 export function FinalCta() {
   return (
-    <section
-      aria-labelledby="cta-title"
-      className="mx-auto w-full max-w-6xl scroll-mt-14 px-6 py-16 md:py-24 lg:px-8 lg:py-32"
-      id="cta"
-    >
-      <Card className="items-center gap-6 rounded-2xl bg-ink px-6 py-16 text-center text-white md:py-24">
-        <h2 className="max-w-2xl text-balance text-3xl font-bold tracking-tight sm:text-4xl" id="cta-title">
-          Start bringing customers back this month.
+    <section aria-labelledby="cta-title" className="relative isolate scroll-mt-14 overflow-hidden bg-ink" id="cta">
+      <Image
+        alt="A smiling barista behind the counter of a busy cafe"
+        className="-z-20 object-cover"
+        fill
+        sizes="100vw"
+        src="/photos/cafe1.jpg"
+      />
+      <div aria-hidden className="absolute inset-0 -z-10 bg-ink/70" />
+      <Reveal className="mx-auto flex max-w-3xl flex-col items-center gap-6 px-6 py-24 text-center text-white md:py-32 lg:py-40">
+        <h2 className="text-balance font-bold text-4xl tracking-tight sm:text-5xl" id="cta-title">
+          Keep the regulars you worked hard to win
         </h2>
-        <p className="max-w-xl text-balance text-base leading-relaxed text-grey-300 sm:text-lg">
-          It connects to the till you already use. Setup takes minutes and there are no contracts.
+        <p className="max-w-xl text-balance text-base text-white/85 sm:text-lg">
+          Connect your till in minutes. DealJo spots who is drifting and brings them back for you.
         </p>
-        <Button render={<a href="/app" />} variant="green">
+        <Button render={<a href="/app" />} size="lg" variant="green">
           Start free
         </Button>
-      </Card>
+      </Reveal>
     </section>
   );
 }

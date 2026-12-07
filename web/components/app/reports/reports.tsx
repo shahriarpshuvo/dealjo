@@ -47,7 +47,7 @@ const split = (n: number, id: BranchId) => {
 };
 
 export function Reports() {
-  const { scale, branchId, branchName } = useDashboard();
+  const { scale, branchId } = useDashboard();
   const [period, setPeriod] = useState<ReportPeriod>("6m");
   const [view, setView] = useState<"campaigns" | "branches">("campaigns");
   const [pdf, setPdf] = useState<"idle" | "working" | "done">("idle");
@@ -96,8 +96,6 @@ export function Reports() {
     timers.current.push(setTimeout(() => setPdf("idle"), 2900));
   };
 
-  const periodLabel = periods.find((p) => p.id === period)?.label ?? "";
-
   return (
     <>
       <PageHeader
@@ -118,7 +116,11 @@ export function Reports() {
         }
         title="Reports"
       >
-        {branchName}, {periodLabel.toLowerCase()}
+        Proof DealJo pays for itself, month by month. This month:{" "}
+        <span className="font-medium text-foreground">
+          {money0(revenue[revenue.length - 1] ?? 0)} from {customers[customers.length - 1] ?? 0} customers
+        </span>
+        .
       </PageHeader>
 
       <div>

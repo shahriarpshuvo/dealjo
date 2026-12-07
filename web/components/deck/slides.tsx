@@ -1,3 +1,4 @@
+import { ChevronRightIcon } from "lucide-react";
 import type { ReactNode } from "react";
 import { GrowthChart } from "@/components/growth-chart";
 import { Logo } from "@/components/logo";
@@ -12,21 +13,32 @@ import { VersusTable } from "@/components/versus-table";
 import {
   automationGroups,
   baseCaseGrowth,
+  blockers,
   competitors,
   dashboardCallouts,
   driftRows,
+  fundingTracks,
+  grantPrograms,
+  grantProject,
+  gtmNext,
   gtmPhases,
+  impactNote,
+  impactStats,
+  journey,
   marketCategories,
-  marketCountries,
+  marketNote,
   marketStats,
+  naasFlow,
+  naasGuardrails,
+  nextSteps,
   plans,
+  pressureSource,
+  pressureStats,
   problemPoints,
   proofSteps,
   scenarios,
-  slideThemes,
   steps,
   unitMetrics,
-  useOfFunds,
   versusRows,
 } from "@/lib/deck-data";
 import { FeatureBento } from "./feature-bento";
@@ -48,31 +60,56 @@ function Note({ children }: { children: ReactNode }) {
 
 function TitleSlide() {
   return (
-    <Slide className="items-center justify-center pb-16 text-center" logo={false} theme={slideThemes[0]}>
+    <Slide className="items-center justify-center pb-16 text-center" logo={false} theme="dark">
       <Logo scale={1.1} tone="dark" />
-      <h1 className="mt-14 text-balance font-bold font-heading text-6xl leading-[1.05] tracking-tight">
-        Turn first visits into regulars.
+      <h1 className="mt-14 max-w-4xl text-balance font-bold font-heading text-6xl leading-[1.05] tracking-tight">
+        The Repeat Demand Engine for local shops.
       </h1>
-      <Lead className="mt-6 text-xl">The Repeat Demand Engine for local shops.</Lead>
+      <Lead className="mt-6 text-xl">Keeping Canada&apos;s neighbourhood shops alive, one regular at a time.</Lead>
+    </Slide>
+  );
+}
+
+function WhyNowSlide() {
+  return (
+    <Slide theme="light">
+      <div className="flex flex-1 flex-col justify-center">
+        <Headline className="max-w-3xl">Canada&apos;s main street is under pressure.</Headline>
+        <Lead className="mt-4 max-w-3xl">
+          Small businesses are 98.2% of Canadian employers and almost half of private sector jobs. Many are one slow season away from closing.
+        </Lead>
+        <div className="mt-10 grid grid-cols-3 gap-3">
+          {pressureStats.map((stat) => (
+            <Card key={stat.label}>
+              <CardHeader className="gap-3 p-6">
+                <CardTitle className="font-bold text-5xl tabular-nums tracking-tight">{stat.value}</CardTitle>
+                <CardDescription className="text-base text-foreground leading-snug">{stat.label}</CardDescription>
+                <CardDescription className="text-xs">{stat.source}</CardDescription>
+              </CardHeader>
+            </Card>
+          ))}
+        </div>
+        <p className="mt-5 text-muted-foreground text-xs">{pressureSource}</p>
+      </div>
     </Slide>
   );
 }
 
 function ProblemSlide() {
   return (
-    <Slide theme={slideThemes[1]}>
+    <Slide theme="light">
       <div className="grid flex-1 grid-cols-[1fr_26rem] items-center gap-16">
         <div>
-          <Headline>Most first visits never become a second.</Headline>
-          <ul className="mt-10 flex flex-col">
+          <Headline>A neighbourhood shop lives on its regulars, and has no way to bring them back.</Headline>
+          <ul className="mt-8 flex flex-col">
             {problemPoints.map((point, i) => (
               <li key={point}>
                 {i > 0 && <Separator />}
-                <p className="py-4 text-lg">{point}</p>
+                <p className="py-3.5 text-lg">{point}</p>
               </li>
             ))}
           </ul>
-          <Lead className="mt-6">The till records every sale, but never says who is drifting away.</Lead>
+          <Lead className="mt-5">The till records every sale, but never says who is drifting away.</Lead>
         </div>
         <div className="flex flex-col items-start gap-3">
           <SinceYouLeft caption="Days since the last visit" rows={driftRows} title="Regulars drifting" />
@@ -83,41 +120,25 @@ function ProblemSlide() {
   );
 }
 
-function LoyaltySlide() {
+function BlockersSlide() {
   return (
-    <Slide theme={slideThemes[2]}>
-      <div className="grid flex-1 grid-cols-[1fr_28rem] items-center gap-16">
-        <div>
-          <Headline>Loyalty cards wait. Customers drift.</Headline>
-          <Lead className="mt-6 max-w-xl">
-            Loyalty tools wait for the customer to come back on their own, then stay silent for months in between.
-          </Lead>
-          <p className="mt-6 max-w-xl text-pretty text-base leading-relaxed">
-            Our first model, a shared coin wallet, needed about 20 visits before a first reward.
-          </p>
+    <Slide theme="light">
+      <div className="flex flex-1 flex-col justify-center">
+        <Headline className="max-w-3xl">Owners know regulars matter. They cannot act on it alone.</Headline>
+        <div className="mt-10 grid grid-cols-3 gap-3">
+          {blockers.map((item) => (
+            <Card key={item.title}>
+              <CardHeader className="gap-3 p-6">
+                <CardTitle className="font-bold text-xl">{item.title}</CardTitle>
+                <CardDescription className="text-base leading-relaxed">{item.body}</CardDescription>
+              </CardHeader>
+            </Card>
+          ))}
         </div>
-        <Card>
-          <CardHeader>
-            <CardTitle>Shared coin wallet</CardTitle>
-            <CardDescription>$0.50 a visit</CardDescription>
-          </CardHeader>
-          <CardPanel>
-            <Progress max={20} value={1}>
-              <div className="flex items-center justify-between gap-2">
-                <ProgressLabel className="font-normal">Visits to a first reward</ProgressLabel>
-                <ProgressValue>{() => "1 of about 20"}</ProgressValue>
-              </div>
-              <ProgressTrack>
-                <ProgressIndicator />
-              </ProgressTrack>
-            </Progress>
-            <Separator className="my-5" />
-            <div className="flex items-center justify-between text-sm">
-              <span className="text-muted-foreground">Messages between visits</span>
-              <span className="tabular-nums">None</span>
-            </div>
-          </CardPanel>
-        </Card>
+        <p className="mt-8 flex items-center gap-3 text-base">
+          <GreenDot />
+          The shops that survive are the ones whose customers keep coming back.
+        </p>
       </div>
     </Slide>
   );
@@ -125,7 +146,7 @@ function LoyaltySlide() {
 
 function SolutionSlide() {
   return (
-    <Slide theme={slideThemes[3]}>
+    <Slide theme="dark">
       <div className="grid flex-1 grid-cols-[1fr_36rem] items-center gap-12">
         <div>
           <Headline>DealJo is the Repeat Demand Engine.</Headline>
@@ -146,7 +167,7 @@ function SolutionSlide() {
 
 function HowSlide() {
   return (
-    <Slide theme={slideThemes[4]}>
+    <Slide theme="light">
       <div className="flex flex-1 flex-col justify-center">
         <div className="flex items-center justify-between gap-12">
           <div>
@@ -173,9 +194,76 @@ function HowSlide() {
   );
 }
 
+function NaasSlide() {
+  return (
+    <Slide theme="light">
+      <div className="flex flex-1 flex-col justify-center">
+        <Headline>Nudge as a Service: the engine behind every return.</Headline>
+        <Lead className="mt-4 max-w-3xl">
+          One shared platform runs the whole loop for every shop. No marketing team, no agency, no campaign calendar.
+        </Lead>
+        <div className="mt-9 flex items-stretch gap-2">
+          {naasFlow.map((step, i) => (
+            <div className="flex min-w-0 flex-1 items-center gap-2" key={step.title}>
+              <Card className="h-full flex-1">
+                <CardHeader className="gap-2 p-5">
+                  <Badge className="mb-1 w-fit" variant={i === naasFlow.length - 1 ? "default" : "outline"}>
+                    {i + 1}
+                  </Badge>
+                  <CardTitle className="font-bold text-base">{step.title}</CardTitle>
+                  <CardDescription className="leading-relaxed">{step.body}</CardDescription>
+                </CardHeader>
+              </Card>
+              {i < naasFlow.length - 1 && (
+                <ChevronRightIcon aria-hidden className="size-4 shrink-0 text-muted-foreground" />
+              )}
+            </div>
+          ))}
+        </div>
+        <div className="mt-7 flex flex-wrap items-center gap-2">
+          <span className="me-2 text-muted-foreground text-sm">Built in from day one</span>
+          {naasGuardrails.map((g) => (
+            <Badge key={g} size="lg" variant="secondary">
+              {g}
+            </Badge>
+          ))}
+        </div>
+      </div>
+    </Slide>
+  );
+}
+
+function MembershipSlide() {
+  return (
+    <Slide theme="light">
+      <div className="flex flex-1 flex-col justify-center">
+        <div className="flex items-end justify-between gap-10">
+          <div>
+            <Headline>Every campaign ends in a membership.</Headline>
+            <Lead className="mt-3">A one time visitor becomes a member, then a regular, then an advocate.</Lead>
+          </div>
+          <Note>Sample data</Note>
+        </div>
+        <ImagePlaceholder className="mt-7 w-full" id="campaigns" />
+        <ol className="mt-5 grid grid-cols-5 gap-3">
+          {journey.map((item, i) => (
+            <li className="flex flex-col gap-1.5" key={item.stage}>
+              <span className="flex items-center gap-2 font-bold text-sm">
+                <Badge variant="outline">{i + 1}</Badge>
+                {item.stage}
+              </span>
+              <span className="text-muted-foreground text-xs leading-relaxed">{item.body}</span>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </Slide>
+  );
+}
+
 function DashboardSlide() {
   return (
-    <Slide theme={slideThemes[5]}>
+    <Slide theme="light">
       <Headline>Three questions, answered every month.</Headline>
       <div className="mt-8 flex min-h-0 flex-1 items-start gap-6">
         <ImagePlaceholder className="h-[27rem] shrink-0" id="dashboard" />
@@ -203,7 +291,7 @@ function DashboardSlide() {
 
 function AutomationsSlide() {
   return (
-    <Slide className="justify-center" theme={slideThemes[6]}>
+    <Slide className="justify-center" theme="light">
       <FeatureBento
         className="max-w-none"
         features={automationGroups}
@@ -215,7 +303,7 @@ function AutomationsSlide() {
 
 function CustomerSlide() {
   return (
-    <Slide className="pt-10 pb-2" theme={slideThemes[7]}>
+    <Slide className="pt-10 pb-2" theme="light">
       <div className="grid min-h-0 flex-1 grid-cols-[1fr_auto] items-center gap-20">
         <div>
           <Headline>The shop&apos;s own page. No app to install.</Headline>
@@ -242,7 +330,7 @@ function CustomerSlide() {
 
 function ProofSlide() {
   return (
-    <Slide theme={slideThemes[8]}>
+    <Slide theme="dark">
       <div className="grid flex-1 grid-cols-[1fr_26rem] items-center gap-16">
         <div>
           <Headline>Every return is proven, not assumed.</Headline>
@@ -281,22 +369,16 @@ function ProofSlide() {
 
 function MarketSlide() {
   return (
-    <Slide className="justify-center" theme={slideThemes[9]}>
+    <Slide className="justify-center" theme="light">
       <StatsBand
         className="max-w-none"
-        description="Estimates from the DealJo business audit."
+        description="Canada first. Independent shops that grow on repeat customers."
         stats={marketStats}
-        title="About 500,000 shops that grow on regulars."
+        title="A Canadian market large enough to build on."
       />
       <div className="mt-8 flex items-center justify-between gap-8">
-        <p className="flex gap-6 text-sm">
-          {marketCountries.map((c) => (
-            <span key={c.name}>
-              <span className="text-muted-foreground">{c.name}</span> <span className="tabular-nums">{c.count}</span>
-            </span>
-          ))}
-        </p>
-        <div className="flex flex-wrap justify-end gap-1.5">
+        <p className="max-w-xl text-muted-foreground text-xs leading-relaxed">{marketNote}</p>
+        <div className="flex max-w-md flex-wrap justify-end gap-1.5">
           {marketCategories.map((c) => (
             <Badge key={c} size="lg" variant="secondary">
               {c}
@@ -310,7 +392,7 @@ function MarketSlide() {
 
 function ModelSlide() {
   return (
-    <Slide theme={slideThemes[10]}>
+    <Slide theme="light">
       <div className="grid flex-1 grid-cols-[1fr_24rem] items-center gap-16">
         <div>
           <Headline>Simple plans, healthy margins.</Headline>
@@ -348,7 +430,7 @@ function ModelSlide() {
 
 function CompetitionSlide() {
   return (
-    <Slide className="justify-center pt-10" theme={slideThemes[11]}>
+    <Slide className="justify-center pt-10" theme="light">
       <VersusTable
         className="max-w-[60rem] [&_h2]:font-bold [&_h2]:text-4xl [&>div]:mt-8"
         description="One flat price, no contracts, no surprise bills."
@@ -388,9 +470,9 @@ function CompetitionSlide() {
 
 function GoToMarketSlide() {
   return (
-    <Slide theme={slideThemes[12]}>
+    <Slide theme="light">
       <div className="flex flex-1 flex-col justify-center">
-        <Headline>One shop at a time, through the marketplace.</Headline>
+        <Headline>Calgary first, then every Canadian main street.</Headline>
         <Lead className="mt-4">Every shop gets value on day one, with no network to build.</Lead>
         <div className="mt-10 grid grid-cols-3 gap-3">
           {gtmPhases.map((phase) => (
@@ -407,7 +489,7 @@ function GoToMarketSlide() {
         </div>
         <Separator className="mt-8" />
         <p className="mt-5 text-muted-foreground text-sm">
-          Then Lightspeed Retail, Clover or Square, the US, and the UK and Australia in year two.
+          {gtmNext}
         </p>
       </div>
     </Slide>
@@ -416,7 +498,7 @@ function GoToMarketSlide() {
 
 function ScenariosSlide() {
   return (
-    <Slide theme={slideThemes[13]}>
+    <Slide theme="light">
       <div className="grid flex-1 grid-cols-[1fr_24rem] items-center gap-14">
         <div>
           <Headline>Three paths to year three.</Headline>
@@ -460,22 +542,151 @@ function ScenariosSlide() {
   );
 }
 
+function ImpactSlide() {
+  return (
+    <Slide theme="light">
+      <div className="flex flex-1 flex-col justify-center">
+        <Headline className="max-w-3xl">What one shop gets back.</Headline>
+        <Lead className="mt-4 max-w-3xl">
+          Revenue that was already walking out the door, returned to a business that needs it to stay open.
+        </Lead>
+        <div className="mt-10 grid grid-cols-4 gap-3">
+          {impactStats.map((stat) => (
+            <Card key={stat.label}>
+              <CardHeader className="gap-2 p-5">
+                <CardTitle className="font-bold text-4xl tabular-nums tracking-tight">{stat.value}</CardTitle>
+                <CardDescription className="text-base text-foreground leading-snug">{stat.label}</CardDescription>
+                <CardDescription className="text-sm leading-relaxed">{stat.detail}</CardDescription>
+              </CardHeader>
+            </Card>
+          ))}
+        </div>
+        <p className="mt-6 max-w-3xl text-base leading-relaxed">{impactNote}</p>
+        <div className="mt-4">
+          <Note>Illustration based on the sample shop</Note>
+        </div>
+      </div>
+    </Slide>
+  );
+}
+
+function FundingPlanSlide() {
+  return (
+    <Slide theme="light">
+      <div className="flex flex-1 flex-col justify-center">
+        <Headline>Three sources of funding, in this order.</Headline>
+        <Lead className="mt-4 max-w-3xl">
+          Grants come first because they cost no ownership and they fund exactly the work DealJo needs next.
+        </Lead>
+        <div className="mt-9 grid grid-cols-3 gap-3">
+          {fundingTracks.map((track, i) => (
+            <Card key={track.title}>
+              <CardHeader className="gap-3 p-6">
+                <Badge className="w-fit" variant={i === 0 ? "default" : "outline"}>
+                  {track.order}
+                </Badge>
+                <CardTitle className="font-bold text-xl">{track.title}</CardTitle>
+                <CardDescription className="font-bold text-base text-foreground">{track.amount}</CardDescription>
+                <CardDescription className="leading-relaxed">{track.body}</CardDescription>
+                <CardDescription className="text-xs">{track.when}</CardDescription>
+              </CardHeader>
+            </Card>
+          ))}
+        </div>
+      </div>
+    </Slide>
+  );
+}
+
+function GrantsSlide() {
+  return (
+    <Slide theme="light">
+      <div className="flex flex-1 flex-col justify-center">
+        <Headline>The government programs DealJo fits.</Headline>
+        <Card className="mt-8">
+          <Table className="text-sm">
+            <TableHeader>
+              <TableRow>
+                <TableHead className="ps-5">Program</TableHead>
+                <TableHead>Run by</TableHead>
+                <TableHead>What it pays</TableHead>
+                <TableHead className="pe-5 text-right">When</TableHead>
+              </TableRow>
+            </TableHeader>
+            <TableBody>
+              {grantPrograms.map((g) => (
+                <TableRow key={g.program}>
+                  <TableCell className="py-3.5 ps-5 font-bold">{g.program}</TableCell>
+                  <TableCell className="py-3.5 text-muted-foreground">{g.runBy}</TableCell>
+                  <TableCell className="py-3.5 whitespace-normal">{g.pays}</TableCell>
+                  <TableCell className="py-3.5 pe-5 text-right">{g.fit}</TableCell>
+                </TableRow>
+              ))}
+            </TableBody>
+          </Table>
+        </Card>
+        <p className="mt-4 text-muted-foreground text-xs">
+          Sources: Alberta Innovates, National Research Council of Canada, Canada Revenue Agency, Government of
+          Alberta, PrairiesCan. Program terms as published in 2026.
+        </p>
+      </div>
+    </Slide>
+  );
+}
+
+function GrantProjectSlide() {
+  return (
+    <Slide theme="light">
+      <div className="flex flex-1 flex-col justify-center">
+        <Headline className="max-w-3xl">{grantProject.headline}</Headline>
+        <Lead className="mt-4">{grantProject.detail}</Lead>
+        <div className="mt-8 grid grid-cols-[20rem_1fr] gap-8">
+          <CardFrame className="self-start">
+            {grantProject.budget.map((b) => (
+              <Card key={b.label}>
+                <CardPanel className="flex items-center justify-between gap-4 p-5">
+                  <span className="text-muted-foreground text-sm">{b.label}</span>
+                  <span className="font-bold text-xl tabular-nums">{b.value}</span>
+                </CardPanel>
+              </Card>
+            ))}
+          </CardFrame>
+          <div className="grid grid-cols-2 gap-3">
+            {grantProject.work.map((w, i) => (
+              <Card key={w.title}>
+                <CardHeader className="gap-2 p-5">
+                  <Badge className="mb-1 w-fit" variant="outline">
+                    {i + 1}
+                  </Badge>
+                  <CardTitle className="font-bold text-base">{w.title}</CardTitle>
+                  <CardDescription className="leading-relaxed">{w.body}</CardDescription>
+                </CardHeader>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </div>
+    </Slide>
+  );
+}
+
 function AskSlide() {
   return (
-    <Slide className="justify-center pb-16" logo={false} theme={slideThemes[14]}>
+    <Slide className="justify-center pb-10" logo={false} theme="dark">
       <Logo scale={0.6} tone="dark" />
-      <Headline className="mt-12 text-5xl">Raising $750,000 to bring regulars back.</Headline>
-      <div className="mt-12 grid max-w-3xl grid-cols-3 gap-3">
-        {useOfFunds.map((f) => (
-          <Card key={f.label}>
-            <CardHeader className="gap-2 p-5">
-              <CardTitle className="font-bold text-2xl tabular-nums">{f.share}</CardTitle>
-              <CardDescription>{f.label}</CardDescription>
-            </CardHeader>
-          </Card>
+      <Headline className="mt-10 max-w-4xl text-5xl">Grant first. Then angels. Then a seed round.</Headline>
+      <Lead className="mt-4 max-w-3xl">
+        Public money proves the engine in real Calgary shops. Private money scales what the proof shows.
+      </Lead>
+      <ul className="mt-9 grid max-w-4xl grid-cols-2 gap-x-10 gap-y-4 text-base">
+        {nextSteps.map((step, i) => (
+          <li className="flex items-start gap-3" key={step}>
+            <Badge variant="outline">{i + 1}</Badge>
+            {step}
+          </li>
         ))}
-      </div>
-      <p className="mt-12 flex items-center gap-3 text-lg">
+      </ul>
+      <p className="mt-10 flex items-center gap-3 text-lg">
         <GreenDot />
         Meherul Mizu, Founder, dealjo.com
       </p>
@@ -485,10 +696,13 @@ function AskSlide() {
 
 export const slides = [
   TitleSlide,
+  WhyNowSlide,
   ProblemSlide,
-  LoyaltySlide,
+  BlockersSlide,
   SolutionSlide,
   HowSlide,
+  NaasSlide,
+  MembershipSlide,
   DashboardSlide,
   AutomationsSlide,
   CustomerSlide,
@@ -498,5 +712,9 @@ export const slides = [
   CompetitionSlide,
   GoToMarketSlide,
   ScenariosSlide,
+  ImpactSlide,
+  FundingPlanSlide,
+  GrantsSlide,
+  GrantProjectSlide,
   AskSlide,
 ];

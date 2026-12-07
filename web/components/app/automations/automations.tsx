@@ -78,7 +78,11 @@ export function Automations() {
   return (
     <>
       <PageHeader action={<DoneButton done="All rules OK" icon={PlayIcon} label="Test rules" />} title="Automations">
-        {running} of {rules.length} running, {sentBy("SMS")} texts and {sentBy("Email")} emails sent this month{branchId === "all" ? "" : ` at ${branchName}`}
+        Rules that nudge the right customer at the right moment, on their own.{" "}
+        <span className="font-medium text-foreground">
+          {running} of {rules.length} running
+        </span>
+        , {sentBy("SMS")} texts and {sentBy("Email")} emails this month{branchId === "all" ? "" : ` at ${branchName}`}.
       </PageHeader>
       {groupOrder.map((g) => (
         <section className="flex flex-col gap-2.5" key={g}>

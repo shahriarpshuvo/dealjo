@@ -45,7 +45,7 @@ export function CalculatorSlider({
           </SliderValue>
         </FieldLabel>
       </Slider>
-      <div aria-hidden className="mt-1 flex justify-between text-xs text-muted-foreground tabular-nums">
+      <div aria-hidden className="mt-1 flex w-full justify-between text-xs text-muted-foreground tabular-nums">
         <span>{formatter.format(min)}</span>
         <span>{formatter.format(max)}</span>
       </div>

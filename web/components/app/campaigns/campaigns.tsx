@@ -1,7 +1,7 @@
 "use client";
 
 import { defineFields, f, type Query } from "@qnot/core";
-import { CalendarClockIcon, FilePenLineIcon, PlusIcon, SendIcon } from "lucide-react";
+import { ActivityIcon, BadgeCheckIcon, CalendarClockIcon, ChevronRightIcon, FilePenLineIcon, PlusIcon, RotateCcwIcon, SendIcon } from "lucide-react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { useDashboard } from "@/components/app/dashboard-store";
@@ -10,7 +10,7 @@ import { PageHeader } from "@/components/app/page-header";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetDescription, SheetFooter, SheetHeader, SheetPanel, SheetPopup, SheetTitle } from "@/components/ui/sheet";
-import { branchOptions, type Campaign, type CampaignStatus, cafePeople, campaigns as seedCampaigns, favouriteOptions, groupBackByBranch, groupReach } from "@/lib/data-campaigns";
+import { branchOptions, type Campaign, type CampaignStatus, cafePeople, campaigns as seedCampaigns, favouriteOptions, groupBackByBranch, groupReach, nudgeFunnel } from "@/lib/data-campaigns";
 import { branches, groupCustomers } from "@/lib/dashboard-data";
 import { cn } from "@/lib/utils";
 import { SegmentBuilder } from "./segment-builder";
@@ -51,7 +51,7 @@ function useDark() {
 }
 
 export function Campaigns() {
-  const { groups, scale, branchId, branchName } = useDashboard();
+  const { groups, scale, branchId, branchName, broughtBack, total } = useDashboard();
   const dark = useDark();
   const reduce = useReducedMotion();
   const [list, setList] = useState<Campaign[]>(seedCampaigns);
@@ -91,8 +91,10 @@ export function Campaigns() {
         }
         title="Campaigns"
       >
-        What earned money this month{branchId === "all" ? " across all branches" : ` at ${branchName}`}, and the one-off sends behind it.
+        DealJo nudges regulars the moment they slip from their usual visit, then counts what they spend{branchId === "all" ? "" : ` at ${branchName}`}.
       </PageHeader>
+
+      <NudgeFlow broughtBack={broughtBack} scale={scale} total={total} />
 
       <div className="grid grid-cols-1 gap-3 @lg:grid-cols-2 @5xl:grid-cols-4">
         {groups.map((g) => {
@@ -222,5 +224,65 @@ export function Campaigns() {
         </SheetPopup>
       </Sheet>
     </>
+  );
+}
+
+function NudgeFlow({ broughtBack, scale, total }: { broughtBack: number; scale: (n: number) => number; total: number }) {
+  const sms = scale(nudgeFunnel.channels.sms);
+  const email = scale(nudgeFunnel.channels.email);
+  const wallet = scale(nudgeFunnel.channels.wallet);
+  const spotted = sms + email + wallet;
+  const joined = Math.min(broughtBack, scale(nudgeFunnel.joined));
+  const pct = (a: number, b: number) => `${Math.round((a / (b || 1)) * 100)}%`;
+  const steps = [
+    { icon: ActivityIcon, title: "Rhythm slips", value: spotted, label: "regulars missed their usual visit", note: "Spotted from till data, no setup" },
+    { icon: SendIcon, title: "Nudge sent", value: spotted, label: "personal nudges sent", note: "" },
+    { icon: RotateCcwIcon, title: "Came back", value: broughtBack, label: `customers back, ${money0(total)} spent`, note: `${pct(broughtBack, spotted)} of those nudged` },
+    { icon: BadgeCheckIcon, title: "Joined membership", value: joined, label: "now earning stamps in Rewards", note: `${pct(joined, broughtBack)} of those who came back` },
+  ];
+  return (
+    <section aria-label="Nudge as a Service" className={cn(card, "flex flex-col gap-4 p-4 @lg:p-5")}>
+      <div className="flex flex-col gap-1">
+        <h3 className="font-bold font-heading text-base">Nudge as a Service: from campaign to membership</h3>
+        <p className="text-pretty text-muted-foreground text-sm">This month, every step runs on its own. The owner only sees the result.</p>
+      </div>
+      <ol className="grid grid-cols-1 gap-3 @lg:grid-cols-2 @5xl:grid-cols-4">
+        {steps.map((st, i) => {
+          const Icon = st.icon;
+          return (
+            <li className="relative flex flex-col gap-3 rounded-xl border bg-background p-4" key={st.title}>
+              <div className="flex items-center gap-2.5">
+                <span className="flex size-8 shrink-0 items-center justify-center rounded-lg bg-secondary">
+                  <Icon className="size-4 text-muted-foreground" />
+                </span>
+                <span className="text-sm">
+                  <span className="text-muted-foreground tabular-nums">{i + 1}.</span> {st.title}
+                </span>
+              </div>
+              <div className="flex flex-col gap-1">
+                <span className="font-bold font-heading text-2xl tabular-nums tracking-tight">
+                  <Tween format={count} value={st.value} />
+                </span>
+                <span className="text-pretty text-muted-foreground text-xs">{st.label}</span>
+              </div>
+              {i === 1 ? (
+                <div className="flex flex-wrap gap-1.5 border-t pt-3">
+                  <Badge variant="outline">SMS {count(sms)}</Badge>
+                  <Badge variant="outline">Email {count(email)}</Badge>
+                  <Badge variant="outline">Wallet pass {count(wallet)}</Badge>
+                </div>
+              ) : (
+                <span className="text-pretty border-t pt-3 text-muted-foreground text-xs">{st.note}</span>
+              )}
+              {i < steps.length - 1 ? (
+                <span aria-hidden className="absolute top-1/2 -right-3 z-10 hidden size-6 -translate-y-1/2 items-center justify-center rounded-full border bg-card text-muted-foreground @5xl:flex">
+                  <ChevronRightIcon className="size-3.5" />
+                </span>
+              ) : null}
+            </li>
+          );
+        })}
+      </ol>
+    </section>
   );
 }

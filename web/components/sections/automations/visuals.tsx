@@ -136,10 +136,10 @@ export function ReviewStars() {
     <div className="flex items-center gap-1" ref={ref}>
       {[0, 1, 2, 3, 4].map((i) => (
         <motion.span
-          animate={{ scale: show ? 1 : 0.4, opacity: show ? 1 : 0 }}
-          initial={{ scale: 0.4, opacity: 0 }}
+          animate={{ scale: show ? 1 : 0.8, opacity: show ? 1 : 0 }}
+          initial={{ scale: 0.8, opacity: 0 }}
           key={i}
-          transition={{ type: instant ? false : "spring", stiffness: 400, damping: 18, delay: instant ? 0 : i * 0.08 }}
+          transition={{ duration: instant ? 0 : 0.3, ease: "easeOut", delay: instant ? 0 : i * 0.08 }}
         >
           <StarIcon aria-hidden className="size-5 fill-green text-green" />
         </motion.span>

@@ -423,10 +423,11 @@ export function Money() {
       <div className="flex flex-col gap-1">
         <h2 className="text-balance font-bold font-heading text-xl tracking-tight">Afternoon, {firstName}</h2>
         <p className="text-pretty text-muted-foreground">
-          {daysLeft} days left in {monthName}. You have brought back{" "}
-          <span className="text-foreground">{broughtBack} customers</span> and{" "}
+          DealJo brings regulars back before they drift. This month:{" "}
+          <span className="font-medium text-foreground">{broughtBack} customers back</span>,{" "}
+          <span className="font-medium text-foreground">{money0(total)} spent</span>,{" "}
           <span className="text-foreground">
-            <Tween format={(n) => `${Math.round(n)}`} value={drifting} /> are about to drift away
+            <Tween format={(n) => `${Math.round(n)}`} value={drifting} /> about to drift
           </span>
           .
         </p>

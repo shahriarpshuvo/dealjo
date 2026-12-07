@@ -16,10 +16,10 @@ import {
   SparklesIcon,
   StarIcon,
   UserPlusIcon,
-  UsersIcon,
-} from "lucide-react";
+  } from "lucide-react";
 import { motion, useReducedMotion } from "motion/react";
 import type { ReactNode } from "react";
+import { Reveal } from "@/components/sections/lower/reveal";
 import { BasketUplift, QuietHourBars, ReturnsArea, ReviewStars } from "@/components/sections/automations/visuals";
 import { groups, shop } from "@/lib/dashboard-data";
 import { cn } from "@/lib/utils";
@@ -180,21 +180,22 @@ function TileCard({ tile, index }: { tile: Tile; index: number }) {
 
 export function Automations() {
   return (
-    <section className="mx-auto w-full max-w-6xl px-6 py-16 lg:px-8 lg:py-24" id="automations">
-      <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
-        <h2 className="max-w-xl text-balance font-bold text-3xl leading-tight tracking-tight sm:text-4xl">
-          14 automations, each reporting its own result.
-        </h2>
-        <p className="flex max-w-sm items-center gap-2 text-base text-muted-foreground md:justify-end">
-          <UsersIcon aria-hidden className="size-4 shrink-0" />
-          Five jobs, one engine, every result counted.
-        </p>
-      </div>
-      <ul className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-6 lg:gap-6">
+    <section
+      aria-label="Automations"
+      className="mx-auto w-full max-w-6xl scroll-mt-14 px-4 sm:px-6 lg:px-8 py-20 md:py-28 lg:py-32"
+      id="automations"
+    >
+      <ul className="grid gap-4 md:grid-cols-2 lg:grid-cols-6 lg:gap-6">
         {tiles.map((tile, index) => (
           <TileCard index={index} key={tile.id} tile={tile} />
         ))}
       </ul>
+      <Reveal className="mx-auto mt-12 max-w-4xl text-center lg:mt-16">
+        <p className="text-base text-muted-foreground sm:text-lg">
+          <span className="block font-bold text-foreground">14 ready-made demand generation automations.</span>
+          Switch on the ones your shop needs, and each one reports its own result.
+        </p>
+      </Reveal>
     </section>
   );
 }

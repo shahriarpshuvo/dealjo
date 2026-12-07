@@ -74,7 +74,7 @@ export function BriefMessages({ shopName, ownerFirstName, broughtBack, revenue, 
                   onClick={() => setState("later")}
                   variant="ghost"
                 >
-                  Not now
+                  Skip
                 </Button>
               </div>
             </motion.div>
@@ -92,7 +92,7 @@ export function BriefMessages({ shopName, ownerFirstName, broughtBack, revenue, 
               </span>
               <div className="min-w-0 flex-1">
                 <p className="font-bold text-base">
-                  {state === "sent" ? `Sent to ${drifting} regulars` : "Saved for later"}
+                  {state === "sent" ? `Sent to ${drifting} regulars` : "Skipped this week"}
                 </p>
                 <p className="text-sm text-white/70">
                   {state === "sent" ? "In your voice, from your shop." : "Nothing was sent."}

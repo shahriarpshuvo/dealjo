@@ -58,7 +58,8 @@ export function Rewards() {
         }
         title="Rewards"
       >
-        Stamps, perks and offers your regulars earn {branchId === "all" ? "across all branches" : `at ${branchName}`}.
+        The membership customers join once a nudge brings them back{branchId === "all" ? "" : ` to ${branchName}`}.{" "}
+        <span className="font-medium text-foreground">{int(scale(stampCard.activeCards))} active members</span>.
       </PageHeader>
 
       <section className={cn(card, "flex flex-col gap-5 p-5")}>

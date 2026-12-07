@@ -1,3 +1,4 @@
+import { GiftIcon } from "lucide-react";
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { customerPass, shop } from "@/lib/sample-data";
@@ -6,7 +7,7 @@ import { cn } from "@/lib/utils";
 function ShopMark({ className }: { className?: string }) {
   return (
     <span
-      className={cn("flex size-8 items-center justify-center rounded-full text-[11px] font-bold text-white", className)}
+      className={cn("flex size-8 items-center justify-center rounded-full text-xs font-bold text-white", className)}
       style={{ backgroundColor: "#121212" }}
     >
       {shop.initials}
@@ -20,7 +21,7 @@ function ScreenHeader() {
       <ShopMark />
       <div className="min-w-0 leading-tight">
         <p className="text-[13px] font-bold">{shop.name}</p>
-        <p className="text-[11px] text-grey-500">{shop.area}</p>
+        <p className="text-xs text-grey-500">{shop.area}</p>
       </div>
     </div>
   );
@@ -36,7 +37,7 @@ export function WelcomeScreen() {
           <ShopMark className="ring-2 ring-white" />
           <div className="leading-tight">
             <p className="text-[13px] font-bold">{shop.name}</p>
-            <p className="text-[11px] text-white/80">{shop.area}</p>
+            <p className="text-xs text-white/80">{shop.area}</p>
           </div>
         </div>
       </div>
@@ -53,7 +54,7 @@ export function WelcomeScreen() {
           <Button className="w-full rounded-xl" size="lg" tabIndex={-1}>
             Join with my number
           </Button>
-          <p className="text-center text-[10px] text-grey-500">No app to download</p>
+          <p className="text-center text-xs text-grey-500">No app to download</p>
         </div>
       </div>
     </div>
@@ -67,7 +68,7 @@ export function ProgressScreen() {
       <ScreenHeader />
       <div className="flex flex-1 flex-col gap-3 px-4 pb-3">
         <div className="rounded-2xl p-4 text-white" style={{ backgroundColor: "#121212" }}>
-          <div className="flex items-center justify-between text-[11px]">
+          <div className="flex items-center justify-between text-xs">
             <span>Stamp card</span>
             <span className="tabular-nums">
               {customerPass.visits} of {customerPass.visitsNeeded}
@@ -89,8 +90,8 @@ export function ProgressScreen() {
                 )}
               </span>
             ))}
-            <span className="flex aspect-square items-center justify-center rounded-full bg-ink text-[9px] font-bold">
-              Free
+            <span className="flex aspect-square items-center justify-center rounded-full bg-ink text-white">
+              <GiftIcon aria-label="Free reward" className="size-3.5" />
             </span>
           </div>
           <p className="mt-3 text-[13px] font-bold leading-snug">
@@ -105,11 +106,11 @@ export function ProgressScreen() {
           </span>
           <div className="leading-tight">
             <p className="text-[13px] font-bold">{customerPass.tier}</p>
-            <p className="text-[11px] text-grey-500">{customerPass.streak} weekly visits in a row</p>
+            <p className="text-xs text-grey-500">{customerPass.streak} weekly visits in a row</p>
           </div>
         </div>
         <div className="rounded-2xl bg-white p-3.5">
-          <p className="text-[11px] text-grey-500">Last visit</p>
+          <p className="text-xs text-grey-500">Last visit</p>
           <p className="mt-0.5 text-[13px]">Tuesday, flat white</p>
         </div>
       </div>
@@ -125,19 +126,19 @@ export function OfferScreen() {
         <div className="overflow-hidden rounded-2xl border border-ink/10">
           <div className="relative h-24">
             <Image alt="" className="object-cover" fill sizes="240px" src="/images/pocket/drink.jpg" />
-            <span className="absolute top-2 left-2 rounded-full bg-white px-2 py-0.5 text-[10px] font-bold">
+            <span className="absolute top-2 left-2 rounded-full bg-white px-2 py-0.5 text-xs font-bold">
               This week
             </span>
           </div>
           <div className="p-3">
             <p className="text-[14px] font-bold leading-snug">{customerPass.offer}</p>
-            <p className="mt-1 text-[11px] text-grey-500">Show this at the counter</p>
+            <p className="mt-1 text-xs text-grey-500">Show this at the counter</p>
           </div>
         </div>
         <div className="mt-3 flex items-center gap-3 rounded-2xl bg-grey-50 p-3">
           <QrCode />
           <div className="leading-tight">
-            <p className="text-[11px] text-grey-500">Redeem code</p>
+            <p className="text-xs text-grey-500">Redeem code</p>
             <p className="mt-0.5 font-mono text-[15px] font-bold tracking-wider">OAT-7K2</p>
           </div>
         </div>
@@ -176,10 +177,10 @@ export function WinBackScreen() {
     <div className="flex flex-1 flex-col bg-white">
       <div className="flex flex-col items-center gap-1 border-b border-ink/10 px-5 pt-12 pb-3">
         <ShopMark />
-        <p className="text-[11px] text-grey-500">{shop.name}</p>
+        <p className="text-xs text-grey-500">{shop.name}</p>
       </div>
       <div className="flex flex-1 flex-col gap-2 px-3 pt-4 text-[12px] leading-snug">
-        <p className="text-center text-[10px] text-grey-500">Text Message, Today 10:12</p>
+        <p className="text-center text-xs text-grey-500">Text Message, Today 10:12</p>
         <p className="max-w-[85%] rounded-2xl rounded-bl-md bg-grey-50 px-3 py-2">
           We miss you, Sam. It has been three weeks since your last flat white.
         </p>
@@ -190,7 +191,7 @@ export function WinBackScreen() {
           Ha, see you tomorrow morning!
         </p>
       </div>
-      <div className="mx-3 mb-3 flex h-8 items-center rounded-full border border-ink/15 px-3 text-[11px] text-grey-500">
+      <div className="mx-3 mb-3 flex h-8 items-center rounded-full border border-ink/15 px-3 text-xs text-grey-500">
         Text Message
       </div>
     </div>

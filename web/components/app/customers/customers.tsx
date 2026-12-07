@@ -95,7 +95,8 @@ export function Customers() {
   return (
     <>
       <PageHeader action={<DoneButton done="Exported" icon={DownloadIcon} label="Export" />} title="Customers">
-        {counts.all} customers{branchId === "all" ? "" : ` at ${branchName}`}, {atRisk} about to drift.
+        Everyone from your till, most at risk first. {counts.all} customers{branchId === "all" ? "" : ` at ${branchName}`},{" "}
+        <span className="font-medium text-foreground">{atRisk} about to drift</span>.
       </PageHeader>
 
       <div className="flex flex-col gap-3 @3xl:flex-row @3xl:items-center @3xl:justify-between">

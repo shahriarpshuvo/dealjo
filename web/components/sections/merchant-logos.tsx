@@ -293,7 +293,7 @@ const merchants: TickerLogo[] = [
 export function MerchantLogos() {
   return (
     <WordmarkTicker
-      className="px-4 py-12 sm:px-8"
+      className="px-4 py-14 sm:px-8 lg:py-20"
       logos={merchants}
       rows={2}
       title="Hotels, coffee shops, boutiques, salons and fashion shops bringing regulars back"

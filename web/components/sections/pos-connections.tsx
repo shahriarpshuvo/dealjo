@@ -4,9 +4,9 @@ import { cn } from "@/lib/utils";
 
 const tiles = [
   {
-    name: "Shopify POS",
-    chip: "First integration",
-    line: "Ships first",
+    name: "The till on your counter",
+    chip: "Connects in minutes",
+    line: "Every sale flows in as it happens",
     src: "/images/pos/shopify-pos.jpg",
     alt: "Barista serving at a cafe till",
     className: "md:col-span-2 lg:row-span-2 min-h-80 md:min-h-96",
@@ -14,55 +14,64 @@ const tiles = [
     featured: true,
   },
   {
-    name: "Lightspeed Retail",
-    chip: "Planned",
-    line: "For boutiques",
-    src: "/images/pos/lightspeed-retail.jpg",
-    alt: "Shopper browsing clothes in a store",
-    className: "min-h-64",
-    sizes: "(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw",
-  },
-  {
-    name: "Clover",
-    chip: "Planned",
-    line: "For cafes",
-    src: "/images/pos/clover.jpg",
-    alt: "Shop owner behind a bakery counter",
-    className: "min-h-64",
-    sizes: "(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw",
-  },
-  {
     name: "Square",
-    chip: "Planned",
-    line: "Tap and go",
+    chip: "Supported",
+    line: "For cafes and counters",
     src: "/images/pos/square.jpg",
     alt: "Customer handing over a payment card",
     className: "min-h-64",
     sizes: "(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw",
   },
   {
+    name: "Clover",
+    chip: "Supported",
+    line: "For bakeries and salons",
+    src: "/images/pos/clover.jpg",
+    alt: "Shop owner behind a bakery counter",
+    className: "min-h-64",
+    sizes: "(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw",
+  },
+  {
+    name: "Lightspeed",
+    chip: "Supported",
+    line: "For boutiques and gift shops",
+    src: "/images/pos/lightspeed-retail.jpg",
+    alt: "Shopper browsing clothes in a store",
+    className: "min-h-64",
+    sizes: "(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw",
+  },
+  {
+    name: "Shopify POS",
+    chip: "Supported",
+    line: "For shops that also sell online",
+    src: "/photos/cafe4.jpg",
+    alt: "A customer paying at a cafe counter",
+    className: "min-h-64",
+    sizes: "(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw",
+  },
+  {
     name: "QR check-in",
-    chip: "No till needed",
-    line: "Scan to join",
-    src: "/images/pos/qr-check-in.jpg",
+    chip: "Scan to join",
+    line: "For shops with any other till",
+    src: "/images/pos/qr-scan.jpg",
     alt: "Person scanning a QR code with a phone",
-    className: "min-h-64 lg:col-span-2",
-    sizes: "(min-width: 1024px) 66vw, (min-width: 768px) 50vw, 100vw",
+    className: "min-h-64",
+    sizes: "(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw",
   },
 ];
 
 export function PosConnections() {
   return (
-    <section className="mx-auto w-full max-w-6xl px-6 py-16 lg:px-8 lg:py-24" id="pos">
+    <section className="mx-auto w-full max-w-6xl px-6 lg:px-8 py-20 md:py-28 lg:py-32" id="pos">
       <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
         <h2 className="max-w-xl text-balance font-bold text-3xl leading-tight tracking-tight sm:text-4xl">
-          Connects to the till you already use
+          Works with the till your shop already has
         </h2>
         <p className="max-w-sm text-pretty text-base text-muted-foreground leading-relaxed md:text-end">
-          Plugs into your till. Or customers scan a QR code to join.
+          Built for neighbourhood shops, whatever sits on the counter. No new hardware.
         </p>
       </div>
-      <ul className="mt-10 grid grid-cols-1 gap-3 md:grid-cols-2 lg:auto-rows-[16rem] lg:grid-cols-3">
+      <ul className="mt-12 grid grid-cols-1 gap-3 lg:mt-16 md:grid-cols-2 lg:auto-rows-[16rem] lg:grid-cols-3">
         {tiles.map((tile) => (
           <li
             className={cn("group relative isolate overflow-hidden rounded-2xl border border-border bg-muted", tile.className)}

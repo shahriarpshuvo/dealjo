@@ -11,7 +11,7 @@ const QUESTIONS: FaqItem[] = [
     id: "till",
     question: "Does it work with the till I already use?",
     answer:
-      "DealJo is built to plug into the point-of-sale system you already use, so every visit flows in on its own. Shopify POS is the first connection being built, followed by Lightspeed Retail, then Clover or Square. If you use another system, you can start with QR check-in at the counter. The till connection is part of the Grow and Pro plans.",
+      "Yes. DealJo plugs into the till on your counter, including Square, Clover, Lightspeed and Shopify POS, so every visit flows in on its own. If you use another system, customers check in with a QR code at the counter. The till connection is part of the Grow and Pro plans.",
   },
   {
     id: "loyalty-card",
@@ -41,7 +41,7 @@ const QUESTIONS: FaqItem[] = [
 
 export function Questions() {
   return (
-    <section className="py-16 lg:py-24" id="questions">
+    <section className=" py-20 md:py-28 lg:py-32" id="questions">
       <Faq
         description="DealJo is not launched yet, so these are plain answers on how it is being built. If yours is not here, ask and we will answer it directly."
         items={QUESTIONS}

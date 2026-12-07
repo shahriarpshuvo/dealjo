@@ -1,0 +1,9 @@
+story-regular.jpg: Pexels, https://www.pexels.com/photo/man-and-woman-standing-at-the-counter-9050571/
+story-empty.jpg: Pexels, https://www.pexels.com/photo/wooden-table-and-chairs-on-black-floor-5865162/
+story-owner.jpg: Pexels, https://www.pexels.com/photo/faceless-barista-working-at-counter-5491053/
+founder.jpg and team-*.jpg: supplied by the client
+story-closed.jpg: Pexels, https://www.pexels.com/photo/closed-sign-hanging-on-storefront-window-28726700/
+market-owners.jpg: Pexels, https://www.pexels.com/photo/smiling-coffee-shop-owners-behind-counter-34164499/
+owner-portrait2.jpg: Pexels, https://www.pexels.com/photo/a-woman-at-the-counter-holding-a-glass-of-coffee-6612616/
+florist-centre.jpg: Pexels, https://www.pexels.com/photo/happy-florist-standing-with-vase-of-flowers-5414011/
+baker-shop.jpg: Pexels, https://www.pexels.com/photo/traditional-bakery-scene-with-artisan-baker-36445212/

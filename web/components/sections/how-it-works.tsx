@@ -54,14 +54,14 @@ const steps = [
 
 export function HowItWorks() {
   return (
-    <section className="mx-auto w-full max-w-6xl px-6 py-16 lg:px-8 lg:py-24" id="how-it-works">
+    <section className="mx-auto w-full max-w-6xl px-6 lg:px-8 py-20 md:py-28 lg:py-32" id="how-it-works">
       <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
         <h2 className="max-w-xl text-balance font-bold text-3xl leading-tight tracking-tight sm:text-4xl">How it works</h2>
         <p className="max-w-sm text-pretty text-base text-muted-foreground leading-relaxed md:text-end">
           DealJo plugs into the point-of-sale system the business already uses and works in four steps.
         </p>
       </div>
-      <ol className="mt-10 grid gap-4 lg:grid-cols-2 lg:gap-6">
+      <ol className="mt-12 grid gap-4 lg:mt-16 lg:grid-cols-2 lg:gap-6">
         {steps.map((step, i) => (
           <li key={step.title}>
             <Card className="h-full">

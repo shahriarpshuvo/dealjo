@@ -1,0 +1,12 @@
+boutique.jpg
+  Source: https://stocksnap.io/photo/people-girl-ECJ7KWKEVA (found via Openverse)
+  Author: Matthew Henry
+  Licence: CC0 1.0
+
+pet-shop.jpg
+  Source: https://www.rawpixel.com/image/5906436/photo-image-background-public-domain-person (found via Openverse)
+  Author: rawpixel, public domain collection (no photographer listed)
+  Licence: CC0 1.0
+  Changes: converted to JPG
+barber.jpg: CC0, Nick Demou, https://stocksnap.io/photo/barbershop-scissors-R9YRHH2JQY
+restaurant.jpg: CC0, Lisa Fotios, https://stocksnap.io/photo/rustic-restaurant-79KTHM0VTK

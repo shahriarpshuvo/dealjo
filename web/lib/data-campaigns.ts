@@ -6,7 +6,7 @@ export interface Campaign {
   id: string;
   name: string;
   status: CampaignStatus;
-  channel: "SMS" | "Email" | "SMS and email";
+  channel: "SMS" | "Email" | "SMS and email" | "Wallet pass";
   audience: number;
   date: string | null;
   revenue: number | null;
@@ -20,14 +20,21 @@ export const groupReach: Record<string, { blurb: string }> = {
   word: { blurb: "Reviews and referrals from happy regulars" },
 };
 
+export const nudgeFunnel = {
+  spotted: 182,
+  channels: { sms: 118, email: 41, wallet: 23 },
+  joined: 38,
+};
+
 export const campaigns: Campaign[] = [
-  { id: "k1", name: "Pumpkin spice launch", status: "sent", channel: "SMS and email", audience: 842, date: "2026-10-02", revenue: 1240, branch: "all" },
-  { id: "k2", name: "Rainy Wednesday", status: "scheduled", channel: "SMS", audience: 316, date: "2026-11-26", revenue: null, branch: "kensington" },
-  { id: "k3", name: "Holiday gift cards", status: "draft", channel: "Email", audience: 1120, date: null, revenue: null, branch: "all" },
-  { id: "k4", name: "Bridgeland open mic night", status: "sent", channel: "SMS", audience: 204, date: "2026-11-14", revenue: 386, branch: "bridgeland" },
-  { id: "k5", name: "New oat milk, on us", status: "sent", channel: "Email", audience: 590, date: "2026-11-05", revenue: 512, branch: "all" },
-  { id: "k6", name: "Inglewood first anniversary", status: "scheduled", channel: "SMS and email", audience: 268, date: "2026-12-03", revenue: null, branch: "inglewood" },
-  { id: "k7", name: "Beans for the holidays", status: "draft", channel: "Email", audience: 430, date: null, revenue: null, branch: "kensington" },
+  { id: "k1", name: "Pumpkin spice launch", status: "sent", channel: "SMS and email", audience: 388, date: "2026-10-02", revenue: 1240, branch: "all" },
+  { id: "k2", name: "Rainy Wednesday", status: "scheduled", channel: "SMS", audience: 148, date: "2026-11-26", revenue: null, branch: "kensington" },
+  { id: "k3", name: "Holiday gift cards", status: "draft", channel: "Email", audience: 402, date: null, revenue: null, branch: "all" },
+  { id: "k4", name: "Bridgeland open mic night", status: "sent", channel: "SMS", audience: 96, date: "2026-11-14", revenue: 386, branch: "bridgeland" },
+  { id: "k5", name: "New oat milk, on us", status: "sent", channel: "Email", audience: 274, date: "2026-11-05", revenue: 512, branch: "all" },
+  { id: "k6", name: "Inglewood first anniversary", status: "scheduled", channel: "SMS and email", audience: 74, date: "2026-12-03", revenue: null, branch: "inglewood" },
+  { id: "k8", name: "Winter warmer, straight to their Wallet", status: "sent", channel: "Wallet pass", audience: 214, date: "2026-11-18", revenue: 298, branch: "all" },
+  { id: "k7", name: "Beans for the holidays", status: "draft", channel: "Email", audience: 196, date: null, revenue: null, branch: "kensington" },
 ];
 
 const first = ["Ada", "Ben", "Cleo", "Dev", "Eli", "Fay", "Gus", "Ivy", "Jun", "Kai", "Lia", "Max", "Nia", "Oli", "Pia", "Rae", "Sol", "Tia", "Uma", "Zoe"];
